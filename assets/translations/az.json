@@ -1,0 +1,370 @@
+{
+  "lang": {
+    "en": "İngilis",
+    "az": "Azərbaycan",
+    "ru": "Rus"
+  },
+  "modal": {
+    "submitting": "Form göndərilir! Zəhmət olmasa gözləyin...⏳",
+    "close": "Bağla"
+  },
+  "navigation": {
+    "home": "Ana Səhifə",
+    "about": "Haqqımızda",
+    "lessons": "Dərslər",
+    "teachers": "Müəllimlər",
+    "concerts": "Konsertlər",
+    "bands": "Qruplar",
+    "contacts": "Əlaqə"
+  },
+  "home": {
+    "hero": {
+      "title": "Beynəlxalq Musiqi Təhsil Mərkəzi",
+      "subtitle": "Bakının mərkəzində peşəkar rəhbərliklə musiqi istedadınızı kəşf edin",
+      "cta": "Səfərinizi Başlayın"
+    },
+    "steps": {
+      "title": "Musiqi Səfəriniz 3 Asan Addımda Başlayır",
+      "step1": {
+        "title": "1. Dərs Seçin",
+        "description": "Bütün yaş və bacarıq səviyyələri üçün uyğunlaşdırılmış geniş musiqi dərslərimizdən seçim edin."
+      },
+      "step2": {
+        "title": "2. Bizimlə Əlaqə Saxlayın",
+        "description": "İlk dərsinizi planlaşdırmaq və ya proqramlarımız haqqında suallarınızı soruşmaq üçün bizə müraciət edin."
+      },
+      "step3": {
+        "title": "3. Məktəbə Gəlin",
+        "description": "Bakıdakı müasir obyektimizə qoşulun və musiqi macəranıza başlayın."
+      }
+    },
+    "about": {
+      "title": "IMEC Haqqında",
+      "description1": "2010-cu ildə qurulan Beynəlxalq Musiqi Təhsil Mərkəzi (IMEC) Azərbaycanda musiqi təhsilində aparıcı mövqedə olaraq bütün yaşlı tələbələrdə istedadı inkişaf etdirir və musiqiyə sevgi aşılayır.",
+      "description2": "Missiyamız, şəxsi inkişafı və bədii ifadəni təşviq edən dəstəkli, yaradıcı mühitdə dünya səviyyəli musiqi təhsili təmin etməkdir.",
+      "benefit1": "Sertifikatlı təlimçilər",
+      "benefit2": "Müasir obyektlər",
+      "benefit3": "Performans imkanları",
+      "benefit4": "Çevik cədvəl",
+      "cta": "Ətraflı"
+    },
+    "lessons": {
+      "title": "Populyar Dərslərimiz",
+      "singing": {
+        "description": "Peşəkar vokal təlimi ilə səsinizi inkişaf etdirin."
+      },
+      "guitar": {
+        "description": "Klassikadan rok-a qədər, bu çox yönlü aləti mənimsəyin."
+      },
+      "drums": {
+        "description": "Ekspert rəhbərliyi ilə ritm və koordinasiya qurun."
+      },
+      "violin": {
+        "description": "Aspirant skripkaçılar üçün klassik təlim."
+      },
+      "cta": "Dərslərə Baxın"
+    },
+    "teachers": {
+      "title": "Müəllimlərimiz",
+      "leyla": {
+        "position": "Vokal Müəllimi",
+        "description": "15 illik tədris təcrübəsi olan klassik cəhətdən təlim keçmiş soprano."
+      },
+      "emin": {
+        "position": "Gitara Müəllimi",
+        "description": "Beynəlxalq performans təcrübəsi olan peşəkar gitaraçı."
+      },
+      "nigar": {
+        "position": "Piano Müəllimi",
+        "description": "Əsas sənətçilər üçün sessiya pianoçusu. Praktik bacarıqlara və musiqiliyə diqqət yetirir."
+      },
+      "cta": "Müəllimlərlə Tanış Olun"
+    },
+    "concerts": {
+      "title": "Konsertlərimiz",
+      "springRecital": {
+        "title": "Yaz Resitalı 2023",
+        "description": "Tələbələrimiz 300-dən çox qonağın iştirak etdiyi bu illik tədbirdə irəliləyişlərini nümayiş etdirdilər."
+      },
+      "jazzNight": {
+        "title": "Caz Gecəsi",
+        "description": "Təcrübəli tələbələrimizin improvizasiya və hisli performanslarından ibarət bir axşam."
+      },
+      "virtuosos": {
+        "title": "Gənc Virtuozlar",
+        "description": "Ən istedadlı tələbələrimiz tənqidi bəyənmiş çətin əsərlər ifa etdilər."
+      },
+      "cta": "Bütün Tədbirlərə Baxın"
+    }
+  },
+  "about": {
+    "hero": {
+      "title": "IMEC Haqqında",
+      "subtitle": "Hekayəmizi, missiyamızı və bizi Bakının aparıcı musiqi təhsil mərkəzinə çevirən amilləri kəşf edin"
+    },
+    "story": {
+      "title": "Hekayəmiz",
+      "description1": "2010-cu ildə qurulan Beynəlxalq Musiqi Təhsil Mərkəzi (IMEC) cəmi üç təlimçi ilə kiçik bir musiqi studiyası kimi fəaliyyətə başladı. Bu gün biz 20-dən çox peşəkar müəllim və yüzlərlə uğurlu tələbə ilə Bakının aparıcı musiqi təhsil müəssisəsinə çevrildik.",
+      "description2": "Qurucumuz Maestro Elvin Həşimov, bütün yaşlı tələbələrin dəstəkli mühitdə dünya səviyyəli musiqi təhsili ala biləcəyi bir yer təsəvvür etdi. Xəyal kimi başlayan bu ideya indi musiqi vasitəsilə saysız həyatı dəyişdirən bir reallığa çevrildi.",
+      "missionTitle": "Missiyamız",
+      "missionDescription": "Fövqəladə təhsil, performans imkanları və icma iştirakı vasitəsilə musiqi istedadını və anlayışını inkişaf etdirmək.",
+      "visionTitle": "Vizyonumuz",
+      "visionDescription": "Azərbaycanda tədris və tələbə nailiyyətlərində əlamətdar olmaqla aparıcı musiqi təhsil mərkəzi kimi tanınmaq.",
+      "cta": "Müəllimlərimizlə Tanış Olun"
+    },
+    "facilities": {
+      "title": "Obyektlərimiz",
+      "learningSpaces": {
+        "title": "Müasir Təlim Məkanları",
+        "description": "Mərkəzimiz yüksək keyfiyyətli alətlər və audio avadanlıqla təchiz edilmiş səskeçirmə məşq otaqlarına malikdir. Hər bir məkan təlimi və yaradıcılığı artırmaq üçün dizayn edilib.",
+        "feature1": "20+ fərdi məşq otağı",
+        "feature2": "3 ansambl repetisiya məkanı",
+        "feature3": "Tələbə layihələri üçün səsyazma studiyası",
+        "feature4": "Peşəkar akustikaya malik performans zalı"
+      },
+      "instruments": {
+        "title": "Alət Kolleksiyası",
+        "title": "Alət Kolleksiyası",
+        "description": "Tələbələrin istifadəsi üçün yüksək keyfiyyətli alətlərin geniş kolleksiyasını saxlayırıq, o cümlədən:",
+        "piano": "Qrand Piano",
+        "guitar": "Akustik Gitara",
+        "drums": "Zərb Alətləri",
+        "strings": "Simli Alətlər",
+        "brass": "Nəfəsli Alətlər",
+        "electricGuitar": "Elektrik Gitara"
+      }
+    },
+    "values": {
+      "title": "Əsas Dəyərlərimiz",
+      "excellence": {
+        "title": "Əlamətdarlıq",
+        "description": "Musiqi təhsilində ən yüksək standartlara çatmağa çalışırıq, metodlarımızı və tədris proqramımızı daim təkmilləşdiririk."
+      },
+      "passion": {
+        "title": "Ehtiras",
+        "description": "Musiqiyə olan sevgimiz etdiyimiz hər şeyi idarə edir, tələbələri öz musiqi ehtiraslarını inkişaf etdirməyə ilhamlandırır."
+      },
+      "community": {
+        "title": "Cəmiyyət",
+        "description": "Tələbələrin birlikdə inkişaf edə biləcəyi və çıxış edə biləcəyi dəstəkli bir musiqi cəmiyyəti qurmağa inanırıq."
+      }
+    },
+    "testimonials": {
+      "title": "Tələbələrimiz Nə Deyir",
+      "review1": "\"IMEC musiqi yanaşmamı dəyişdi. Müəllimlər inanılmaz dərəcədə bilikli və dəstəkleyicidir. İki illik piano dərslərindən sonra mən Bakı Musiqi Akademiyasına qəbul olundum!\"",
+      "review2": "\"IMEC-də gitara proqramı fövqəladədir. Təlimçim həm texniki bacarıqlarımı, həm də musiqi ifadəmizi inkişaf etdirməyə kömək etdi. İndi yerli caz ansamblı ilə müntəzəm çıxış edirəm.\"",
+      "review3": "\"Yetkin bir tələbə olaraq, skripka dərslərinə başlamaqdan narahat idim. IMEC-dəki müəllimlər məni tamamilə rahat hiss etdirdilər və təsəvvür etdiyimdən daha sürətli irəliləməyimə kömək etdilər.\""
+    },
+    "cta": {
+      "title": "Öyrənməyə Hazırsınız?",
+      "subtitle": "İlk dərsinizi bu gün rezerv edin və müəlliminizlə pulsuz 30 dəqiqəlik məsləhəşş alın!",
+      "button": "İlk Dərsinizi Rezerv Edin"
+    }
+  },
+  "contacts": {
+    "title": "Bizimlə Əlaqə",
+    "subtitle": "Suallarınıza cavab vermək və musiqi səfərinizə başlamağınıza kömək etmək üçün buradayıq.",
+    "getInTouch": "Əlaqə Saxlayın",
+    "contactInfo": "Əlaqə Məlumatları",
+    "address": "Ünvan",
+    "phone": "Telefon",
+    "email": "E-poçt",
+    "hours": "İş Saatları",
+    "fullName": "Tam Ad",
+    "emailPlaceholder": "nümunə@mail.com",
+    "phonePlaceholder": "+994......",
+    "interest": "Maraq",
+    "selectLesson": "Dərs seçin",
+    "singing": "Oxuma",
+    "guitar": "Gitara",
+    "piano": "Piano",
+    "drums": "Zərb Alətləri",
+    "violin": "Skripka",
+    "other": "Digər",
+    "message": "Mesaj",
+    "writeMessage": "Mesaj yazın",
+    "sendMessage": "Mesaj Göndər",
+    "nameError": "Zəhmət olmasa tam adınızı daxil edin.",
+    "emailError": "Zəhmət olmasa e-poçtunuzu düzgün daxil edin.",
+    "phoneError": "Zəhmət olmasa telefon nömrənizi düzgün daxil edin.",
+    "interestError": "Zəhmət olmasa seçimlərdən birini seçin.",
+    "hoursDetail": {
+      "weekdays": "Bazar ertəsi - Cümə: 09:00 - 20:00",
+      "saturday": "Şənbə: 10:00 - 18:00",
+      "sunday": "Bazar: Bağlı"
+    }
+  },
+  "bands": {
+    "hero": {
+      "title": "Qruplarımız",
+      "subtitle": "Müxtəlif janr və üslublarda musiqi ifa edən istedadlı IMEC qruplarını kəşf edin."
+    },
+    "members": "üzv",
+    "activeSince": "Fəaliyyət göstərir",
+    "readMore": "Ətraflı",
+    "genres": {
+      "rock": "Rok",
+      "alternative": "Alternativ",
+      "indie": "İndi",
+      "classical": "Klassik",
+      "baroque": "Barokko",
+      "chamber": "Kamera",
+      "jazz": "Caz",
+      "fusion": "Füzyon",
+      "improvisation": "İmprovizasiya"
+    },
+    "bands": {
+      "crescendos": {
+        "name": "The Crescendos",
+        "description": "2021-ci ildə qurulan bu enerjili rok qrupu bir neçə yerli məkanda çıxış edib və 2022-ci ildə Bakının Qruplar Döyüşündə qalib gəlib."
+      },
+      "classical": {
+        "name": "Klassik Ansambl",
+        "description": "Klassik ansamblımız Barokko dövründən Müasir dövrə qədər olan əsərlərin ifasında ixtisaslaşıb, istedadlı simli və nəfəsli alət ifaçılarını birləşdirir."
+      },
+      "jazz": {
+        "name": "Caz Kollektivi",
+        "description": "Bu dinamik caz qrupu ənənəvi standartları və müasir improvizasiyanı araşdıraraq, auditoriyanı heyran edən hisli performanslar yaradır."
+      }
+    },
+    "cta": {
+      "title": "Öyrənməyə Hazırsınız?",
+      "subtitle": "İlk dərsinizi bu gün rezerv edin və müəlliminizlə pulsuz 30 dəqiqəlik məsləhəşş alın!",
+      "button": "İlk Dərsinizi Rezerv Edin"
+    }
+  },
+  "concerts": {
+    "hero": {
+      "title": "Yaxınlaşan Konsertlər",
+      "subtitle": "Tələbələrimizin və müəllimlərimizin ifaları"
+    },
+    "details": "Ətraflı",
+    "events": {
+      "springPiano": {
+        "name": "Yaz Piano Axşamı",
+        "performers": "Leyla Gərayzadənin tələbələri",
+        "date": "15 May 2023, saat 18:00",
+        "location": "Baş Zal, Musiqi küç., 24",
+        "price": "Pulsuz"
+      },
+      "musicalDialogues": {
+        "name": "Musiqi Dialoqları",
+        "performers": "Kamera ansamblı \"Harmoniya\"",
+        "date": "22 May 2023, saat 19:30",
+        "location": "Kiçik Zal, Musiqi küç., 24",
+        "price": "5 AZN"
+      },
+      "childrensChoir": {
+        "name": "Uşaq Xoru \"Sevinc\"",
+        "performers": "Mövsüm Final Konserti",
+        "date": "1 İyun 2023, saat 17:00",
+        "location": "Orfey Konsert Zalı, Mərkəzi küç., 15",
+        "price": "50 AZN"
+      }
+    },
+    "cta": {
+      "title": "Öyrənməyə Hazırsınız?",
+      "subtitle": "İlk dərsinizi bu gün rezerv edin və müəlliminizlə pulsuz 30 dəqiqəlik məsləhəşş alın!",
+      "button": "İlk Dərsinizi Rezerv Edin"
+    }
+  },
+  "lessons": {
+    "hero": {
+      "title": "Musiqi Dərslərimiz",
+      "subtitle": "Təlimçilərimizlə musiqi potensialınızı kəşf edin. İstər başlayan, istərsə də təcrübəli musiqiçi olun, sizin üçün mükəmməl dərsimiz var."
+    },
+    "readMore": "Ətraflı",
+    "format": {
+      "private": "Fərdi",
+      "group": "Qrup",
+      "online": "Onlayn"
+    },
+    "types": {
+      "vocal": {
+        "title": "Vokal Dərsləri",
+        "description": "Peşəkar vokal təlimi, nəfəs texnikaları və ifa bacarıqları ilə oxuma səsinizi inkişaf etdirin."
+      },
+      "guitar": {
+        "title": "Gitara Dərsləri",
+        "description": "Klassikadan müasir üslublara qədər gitara texnikalarını, akkordları və musiqi nəzəriyyəsini mənimsəyin."
+      },
+      "piano": {
+        "title": "Piano Əsasları",
+        "description": "Düzgün duruş, əl mövqeyi və not oxuma daxil olmaqla piano ifasının əsaslarını öyrənin."
+      }
+    },
+    "teachers": {
+      "leyla": {
+        "position": "Vokal müəllimi"
+      },
+      "emin": {
+        "position": "Gitara Müəllimi"
+      },
+      "nigar": {
+        "position": "Piano Təlimçisi"
+      }
+    },
+    "testimonials": {
+      "title": "Tələbələrimiz Nə Deyir",
+      "review1": "\"Saranın piano dərsləri bir neçə ay ərzində ifamı dəyişdi. Onun səbri və peşəkarlığı öyrənməni xoş və effektiv etdi.\"",
+      "review2": "\"Gitara proqramı gözləntilərimi aşdı. Təlimçim həm texniki bacarıqlarımı, həm də musiqi ifadəmi inkişaf etdirməyə kömək etdi.\"",
+      "review3": "\"Yetkin bir tələbə olaraq, musiqi dərslərinə başlamaqdan narahat idim. Müəllimlər məni rahat hiss etdirdi və sürətlə irəliləməyimə kömək etdi.\""
+    },
+    "cta": {
+      "title": "Öyrənməyə Hazırsınız?",
+      "subtitle": "İlk dərsinizi bu gün rezerv edin və müəlliminizlə pulsuz 30 dəqiqəlik məsləhəşş alın!",
+      "button": "İlk Dərsinizi Rezerv Edin"
+    }
+  },
+  "teachers": {
+    "hero": {
+      "title": "Müəllimlərimizlə Tanış Olun",
+      "subtitle": "Həvəsli və təcrübəli təlimçilərimiz musiqi hədəflərinizə çatmağınıza kömək etməyə həsr ediblər."
+    },
+    "viewProfile": "Profili Göstər",
+    "format": {
+      "private": "Fərdi",
+      "group": "Qrup",
+      "online": "Onlayn"
+    },
+    "leyla": {
+      "position": "Vokal Müəllimi",
+      "description": "15 illik tədris təcrübəsi olan klassik cəhətdən təlim keçmiş soprano. Vokal texnikası, nəfəs nəzarəti və ifaya hazırlıq ixtisaslaşıb."
+    },
+    "emin": {
+      "position": "Gitara Müəllimi",
+      "description": "Beynəlxalq performans təcrübəsi olan peşəkar gitaraçı. Klassik, flamenko və müasir gitara üslubları üzrə mütəxəssis."
+    },
+    "nigar": {
+      "position": "Piano Təlimçisi",
+      "description": "Əsas sənətçilər üçün sessiya pianoçusu, 12 illik tədris təcrübəsi. Praktik bacarıqlara, musiqiliyə və texniki əlamətdarlığa diqqət yetirir."
+    },
+    "whyChoose": {
+      "title": "Niyə Müəllimlərimizi Seçməlisiniz",
+      "qualifications": {
+        "title": "Peşəkar İxtisaslar",
+        "description": "Bütün müəllimlərimiz musiqi sahəsində ali təhsilə malikdir və geniş tədris təcrübəsinə sahibdir."
+      },
+      "approach": {
+        "title": "Tələbə Mərkəzli Yanaşma",
+        "description": "Müəllimlərimiz metodlarını hər tələbənin öyrənmə üslubuna və musiqi hədəflərinə uyğunlaşdırır."
+      },
+      "results": {
+        "title": "Sübuta Yetirilmiş Nəticələr",
+        "description": "Tələbələrimizin bir çoxu müsabiqələrdə qalib gəlib və peşəkar musiqi karyerası qurublar."
+      }
+    },
+    "cta": {
+      "title": "Öyrənməyə Hazırsınız?",
+      "subtitle": "İlk dərsinizi bu gün rezerv edin və müəlliminizlə pulsuz 30 dəqiqəlik məsləhəşş alın!",
+      "button": "İlk Dərsinizi Rezerv Edin"
+    }
+  },
+  "footer": {
+    "description": "Beynəlxalq Musiqi Təhsil Mərkəzi - Bakı, Azərbaycanda peşəkar musiqi təhsilinə açılan qapınız.",
+    "quickLinks": "Sürətli Keçidlər",
+    "popularClasses": "Populyar Dərslər",
+    "contactInfo": "Əlaqə Məlumatı",
+    "copyright": "© 2025 Beynəlxalq Musiqi Təhsil Mərkəzi. Bütün hüquqlar qorunur."
+  }
+}

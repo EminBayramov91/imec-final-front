@@ -1,0 +1,369 @@
+{
+  "lang": {
+    "en": "English",
+    "az": "Azerbaijani",
+    "ru": "Russian"
+  },
+  "modal": {
+    "submitting": "Form is submitting! Please wait...⏳",
+    "close": "Close"
+  },
+  "navigation": {
+    "home": "Home",
+    "about": "About",
+    "lessons": "Lessons",
+    "teachers": "Teachers",
+    "concerts": "Concerts",
+    "bands": "Bands",
+    "contacts": "Contacts"
+  },
+  "home": {
+    "hero": {
+      "title": "International Music Education Center",
+      "subtitle": "Discover your musical talent with professional guidance in the heart of Baku",
+      "cta": "Start Your Journey"
+    },
+    "steps": {
+      "title": "Your Musical Journey Starts in 3 Easy Steps",
+      "step1": {
+        "title": "1. Pick a Lesson",
+        "description": "Choose from our wide range of music lessons tailored for all ages and skill levels."
+      },
+      "step2": {
+        "title": "2. Contact Us",
+        "description": "Reach out to schedule your first lesson or to ask any questions about our programs."
+      },
+      "step3": {
+        "title": "3. Come to School",
+        "description": "Join us at our modern facility in Baku and begin your musical adventure."
+      }
+    },
+    "about": {
+      "title": "About IMEC",
+      "description1": "Founded in 2010, the International Music Education Center (IMEC) has been at the forefront of music education in Azerbaijan, nurturing talent and fostering a love for music in students of all ages.",
+      "description2": "Our mission is to provide world-class music education in a supportive, creative environment that encourages personal growth and artistic expression.",
+      "benefit1": "Certified instructors",
+      "benefit2": "Modern facilities",
+      "benefit3": "Performance opportunities",
+      "benefit4": "Flexible scheduling",
+      "cta": "Read More"
+    },
+    "lessons": {
+      "title": "Our Popular Lessons",
+      "singing": {
+        "description": "Develop your voice with professional vocal training."
+      },
+      "guitar": {
+        "description": "From classical to rock, master this versatile instrument."
+      },
+      "drums": {
+        "description": "Build rhythm and coordination with expert guidance."
+      },
+      "violin": {
+        "description": "Classical training for aspiring violinists."
+      },
+      "cta": "View All Lessons"
+    },
+    "teachers": {
+      "title": "Our Teachers",
+      "leyla": {
+        "position": "Vocal Coach",
+        "description": "Classically trained soprano with 15 years of teaching experience."
+      },
+      "emin": {
+        "position": "Guitar Instructor",
+        "description": "Professional guitarist with international performance experience."
+      },
+      "nigar": {
+        "position": "Piano Instructor",
+        "description": "Session pianist for major artists. Focusing on practical skills and musicality."
+      },
+      "cta": "Meet All Teachers"
+    },
+    "concerts": {
+      "title": "Our Concerts",
+      "springRecital": {
+        "title": "Spring Recital 2023",
+        "description": "Our students showcased their progress in this annual event attended by over 300 guests."
+      },
+      "jazzNight": {
+        "title": "Jazz Night",
+        "description": "An evening of improvisation and soulful performances by our advanced students."
+      },
+      "virtuosos": {
+        "title": "Young Virtuosos",
+        "description": "Our most talented students performed challenging pieces to critical acclaim."
+      },
+      "cta": "View All Events"
+    }
+  },
+  "about": {
+    "hero": {
+      "title": "About IMEC",
+      "subtitle": "Discover our story, mission, and what makes us the premier music education center in Baku"
+    },
+    "story": {
+      "title": "Our Story",
+      "description1": "Founded in 2010, the International Music Education Center (IMEC) began as a small music studio with just three instructors. Today, we've grown into Baku's premier music education institution with over 20 professional teachers and hundreds of successful students.",
+      "description2": "Our founder, Maestro Elvin Həşimov, envisioned a place where students of all ages could receive world-class music education in a nurturing environment. What started as a dream has now become a reality that has transformed countless lives through music.",
+      "missionTitle": "Our Mission",
+      "missionDescription": "To cultivate musical talent and appreciation through exceptional education, performance opportunities, and community engagement.",
+      "visionTitle": "Our Vision",
+      "visionDescription": "To be recognized as the leading music education center in Azerbaijan, known for excellence in teaching and student achievement.",
+      "cta": "Meet Our Teachers"
+    },
+    "facilities": {
+      "title": "Our Facilities",
+      "learningSpaces": {
+        "title": "Modern Learning Spaces",
+        "description": "Our center features soundproof practice rooms equipped with high-quality instruments and audio equipment. Each space is designed to enhance learning and creativity.",
+        "feature1": "20+ individual practice rooms",
+        "feature2": "3 ensemble rehearsal spaces",
+        "feature3": "Recording studio for student projects",
+        "feature4": "Performance hall with professional acoustics"
+      },
+      "instruments": {
+        "title": "Instrument Collection",
+        "description": "We maintain an extensive collection of high-quality instruments for student use, including:",
+        "piano": "Grand Pianos",
+        "guitar": "Acoustic Guitars",
+        "drums": "Drum Sets",
+        "strings": "String Instruments",
+        "brass": "Brass Instruments",
+        "electricGuitar": "Electric Guitar"
+      }
+    },
+    "values": {
+      "title": "Our Core Values",
+      "excellence": {
+        "title": "Excellence",
+        "description": "We strive for the highest standards in music education, constantly improving our methods and curriculum."
+      },
+      "passion": {
+        "title": "Passion",
+        "description": "Our love for music drives everything we do, inspiring students to develop their own musical passion."
+      },
+      "community": {
+        "title": "Community",
+        "description": "We believe in building a supportive musical community where students can grow and perform together."
+      }
+    },
+    "testimonials": {
+      "title": "What Our Students Say",
+      "review1": "\"IMEC transformed my approach to music. The teachers are incredibly knowledgeable and supportive. After two years of piano lessons, I was accepted to the Baku Music Academy!\"",
+      "review2": "\"The guitar program at IMEC is outstanding. My instructor helped me develop both technical skills and musical expression. I now perform regularly with a local jazz ensemble.\"",
+      "review3": "\"As an adult learner, I was nervous about starting violin lessons. The teachers at IMEC made me feel completely comfortable and helped me progress faster than I imagined possible.\""
+    },
+    "cta": {
+      "title": "Ready To Start Learning?",
+      "subtitle": "Book your first lesson today and receive a free 30-minute consultation with your teacher!",
+      "button": "Book Your First Lesson"
+    }
+  },
+  "contacts": {
+    "title": "Contact Us",
+    "subtitle": "We're here to answer your questions and help you start your musical journey.",
+    "getInTouch": "Get in Touch",
+    "contactInfo": "Contact Information",
+    "address": "Address",
+    "phone": "Phone",
+    "email": "Email",
+    "hours": "Hours",
+    "fullName": "Full Name",
+    "emailPlaceholder": "example@mail.com",
+    "phonePlaceholder": "+994......",
+    "interest": "Interest",
+    "selectLesson": "Select a lesson",
+    "singing": "Singing",
+    "guitar": "Guitar",
+    "piano": "Piano",
+    "drums": "Drums",
+    "violin": "Violin",
+    "other": "Other",
+    "message": "Message",
+    "writeMessage": "Write a message",
+    "sendMessage": "Send Message",
+    "nameError": "Please enter your full name.",
+    "emailError": "Please enter your email correctly.",
+    "phoneError": "Please enter your phone number correctly.",
+    "interestError": "Please select one of the options.",
+    "hoursDetail": {
+      "weekdays": "Monday - Friday: 9:00 AM - 8:00 PM",
+      "saturday": "Saturday: 10:00 AM - 6:00 PM",
+      "sunday": "Sunday: Closed"
+    }
+  },
+  "bands": {
+    "hero": {
+      "title": "Our Bands",
+      "subtitle": "Discover talented IMEC bands performing music of various genres and styles."
+    },
+    "members": "members",
+    "activeSince": "Active since",
+    "readMore": "Read More",
+    "genres": {
+      "rock": "Rock",
+      "alternative": "Alternative",
+      "indie": "Indie",
+      "classical": "Classical",
+      "baroque": "Baroque",
+      "chamber": "Chamber",
+      "jazz": "Jazz",
+      "fusion": "Fusion",
+      "improvisation": "Improvisation"
+    },
+    "bands": {
+      "crescendos": {
+        "name": "The Crescendos",
+        "description": "Formed in 2021, this energetic rock band has performed at several local venues and won the Baku Battle of the Bands in 2022."
+      },
+      "classical": {
+        "name": "Classical Ensemble",
+        "description": "Our classical ensemble specializes in performing works from Baroque to Contemporary periods, featuring talented string and wind players."
+      },
+      "jazz": {
+        "name": "Jazz Collective",
+        "description": "This dynamic jazz group explores traditional standards and modern improvisation, creating soulful performances that captivate audiences."
+      }
+    },
+    "cta": {
+      "title": "Ready To Start Learning?",
+      "subtitle": "Book your first lesson today and receive a free 30-minute consultation with your teacher!",
+      "button": "Book Your First Lesson"
+    }
+  },
+  "concerts": {
+    "hero": {
+      "title": "Upcoming Concerts",
+      "subtitle": "Performances by our students and teachers"
+    },
+    "details": "Details",
+    "events": {
+      "springPiano": {
+        "name": "Spring Piano Evening",
+        "performers": "Students of Leyla Gerayzade",
+        "date": "May 15, 2023, 6:00 PM",
+        "location": "Main Hall, Music St., 24",
+        "price": "Free"
+      },
+      "musicalDialogues": {
+        "name": "Musical Dialogues",
+        "performers": "Chamber ensemble \"Harmony\"",
+        "date": "May 22, 2023, 7:30 PM",
+        "location": "Small Hall, Music St., 24",
+        "price": "5 AZN"
+      },
+      "childrensChoir": {
+        "name": "Children's Choir \"Joy\"",
+        "performers": "Season Finale Concert",
+        "date": "June 1, 2023, 5:00 PM",
+        "location": "Orpheus Concert Hall, Central St., 15",
+        "price": "50 AZN"
+      }
+    },
+    "cta": {
+      "title": "Ready to Start Learning?",
+      "subtitle": "Book your first lesson today and receive a free 30-minute consultation with your teacher!",
+      "button": "Book Your First Lesson"
+    }
+  },
+  "lessons": {
+    "hero": {
+      "title": "Our Music Lessons",
+      "subtitle": "Discover your musical potential with our instructors. Whether you're a beginner or advanced musician, we have the perfect lesson for you."
+    },
+    "readMore": "Read More",
+    "format": {
+      "private": "Private",
+      "group": "Group",
+      "online": "Online"
+    },
+    "types": {
+      "vocal": {
+        "title": "Vocal Lessons",
+        "description": "Develop your singing voice with professional vocal training, breathing techniques, and performance skills."
+      },
+      "guitar": {
+        "title": "Guitar Lessons",
+        "description": "Master guitar techniques, chords, and music theory from classical to contemporary styles."
+      },
+      "piano": {
+        "title": "Piano Fundamentals",
+        "description": "Learn the basics of piano playing, including proper posture, hand positioning, and reading sheet music."
+      }
+    },
+    "teachers": {
+      "leyla": {
+        "position": "Vocal teacher"
+      },
+      "emin": {
+        "position": "Guitar Teacher"
+      },
+      "nigar": {
+        "position": "Piano Instructor"
+      }
+    },
+    "testimonials": {
+      "title": "What Our Students Say",
+      "review1": "\"Sarah's piano lessons transformed my playing in just a few months. Her patience and expertise made learning enjoyable and effective.\"",
+      "review2": "\"The guitar program exceeded my expectations. My instructor helped me develop both technical skills and musical expression.\"",
+      "review3": "\"As an adult learner, I was nervous about starting music lessons. The teachers made me feel comfortable and helped me progress quickly.\""
+    },
+    "cta": {
+      "title": "Ready To Start Learning?",
+      "subtitle": "Book your first lesson today and receive a free 30-minute consultation with your teacher!",
+      "button": "Book Your First Lesson"
+    }
+  },
+  "teachers": {
+    "hero": {
+      "title": "Meet Our Teachers",
+      "subtitle": "Our passionate and experienced instructors are dedicated to helping you achieve your musical goals."
+    },
+    "viewProfile": "View Profile",
+    "format": {
+      "private": "Private",
+      "group": "Group",
+      "online": "Online"
+    },
+    "leyla": {
+      "position": "Vocal Teacher",
+      "description": "Classically trained soprano with 15 years of teaching experience. Specializes in vocal technique, breathing control, and performance preparation."
+    },
+    "emin": {
+      "position": "Guitar Teacher",
+      "description": "Professional guitarist with international performance experience. Expert in classical, flamenco, and contemporary guitar styles."
+    },
+    "nigar": {
+      "position": "Piano Instructor",
+      "description": "Session pianist for major artists with 12 years of teaching experience. Focuses on practical skills, musicality, and technical excellence."
+    },
+    "whyChoose": {
+      "title": "Why Choose Our Teachers",
+      "qualifications": {
+        "title": "Professional Qualifications",
+        "description": "All our teachers hold advanced degrees in music and have extensive teaching experience."
+      },
+      "approach": {
+        "title": "Student-Centered Approach",
+        "description": "Our teachers adapt their methods to each student's learning style and musical goals."
+      },
+      "results": {
+        "title": "Proven Results",
+        "description": "Many of our students have won competitions and pursued professional music careers."
+      }
+    },
+    "cta": {
+      "title": "Ready to Start Learning?",
+      "subtitle": "Book your first lesson today and receive a free 30-minute consultation with your teacher!",
+      "button": "Book Your First Lesson"
+    }
+  },
+  "footer": {
+    "description": "International Music Education Center - Your gateway to professional music education in Baku, Azerbaijan.",
+    "quickLinks": "Quick Links",
+    "popularClasses": "Popular Classes",
+    "contactInfo": "Contact Info",
+    "copyright": "© 2025 International Music Education Center. All rights reserved."
+  }
+}

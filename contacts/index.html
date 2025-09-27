@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+
+    <title>Contact IMEC – International Music Education Center</title>
+    <meta name="description" content="Get in touch with IMEC in Baku. Find our address, phone number, email, and contact form for inquiries about lessons, concerts, and courses.">
+    <meta name="keywords" content="Contact IMEC, music school Baku, IMEC address, IMEC phone, music lessons contact, music production contact">
+
+    <!-- Open Graph for social sharing -->
+    <meta property="og:title" content="IMEC – International Music Education Center" />
+    <meta property="og:description" content="Music school in Baku: guitar, vocals, piano, music production, arranging, recording, mixing, mastering. For kids and adults." />
+    <meta property="og:image" content="https://imec-school.com/imec-preview.png" />
+    <meta property="og:url" content="https://imec-school.com" />
+    <meta property="og:type" content="website" />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-title" content="MyWebSite" />
+    <link rel="manifest" href="/site.webmanifest" />
+
+    <!-- Fonts & Icons -->
+    <script src="https://cdn.jsdelivr.net/npm/iconify-icon@3/dist/iconify-icon.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <!-- Styles & Scripts -->
+    <link rel="stylesheet" href="/assets/css/style.css">
+    <script defer src="/assets/js/main.js"></script>
+</head>
+<body>
+<div class="modal">
+    <div class="modal-card">
+        <div class="modal-spinner"></div>
+        <div class="modal-success"></div>
+        <div class="modal-error"></div>
+        <div class="modal-text" data-i18n="modal.submitting"></div>
+        <button type="button" class="modal-close-btn" data-i18n="modal.close"></button>
+    </div>
+</div>
+<header class="header">
+    <div class="container">
+        <div class="header-inner">
+            <div class="header-nav">
+                <a href="/">
+                    <img src="/assets/images/logo.svg" alt="logo image">
+                </a>
+                <nav>
+                    <ul>
+                        <li><a href="/" data-i18n="navigation.home"></a></li>
+                        <li><a href="/about/" data-i18n="navigation.about"></a></li>
+                        <li><a href="/lessons/" data-i18n="navigation.lessons"></a></li>
+                        <li><a href="/teachers/" data-i18n="navigation.teachers"></a></li>
+                        <li><a href="/concerts/" data-i18n="navigation.concerts"></a></li>
+                        <li><a href="/bands/" data-i18n="navigation.bands"></a></li>
+                        <li><a href="/contacts/" data-i18n="navigation.contacts"></a></li>
+                    </ul>
+                </nav>
+            </div>
+            <div class="header-lang">
+                <button type="button" class="header-btn">
+                    <span class="current-lang"></span>
+                    <i class="fas fa-chevron-down"></i>
+                </button>
+                <div class="language-dropdown">
+                    <span class="lang-option" data-lang="en" data-i18n="lang.en"></span>
+                    <span class="lang-option" data-lang="az" data-i18n="lang.az"></span>
+                    <span class="lang-option" data-lang="ru" data-i18n="lang.ru"></span>
+                </div>
+            </div>
+        </div>
+        <div class="header-mobile">
+            <div class="header-mobile-logo">
+                <a href="/">
+                    <img src="/assets/images/logo.svg" alt="logo image">
+                </a>
+                <div class="header-mobile-burger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+            <div class="header-mobile-inner">
+                <nav>
+                    <ul>
+                        <li><a href="/" data-i18n="navigation.home"></a></li>
+                        <li><a href="/about/" data-i18n="navigation.about"></a></li>
+                        <li><a href="/lessons/" data-i18n="navigation.lessons"></a></li>
+                        <li><a href="/teachers/" data-i18n="navigation.teachers"></a></li>
+                        <li><a href="/concerts/" data-i18n="navigation.concerts"></a></li>
+                        <li><a href="/bands/" data-i18n="navigation.bands"></a></li>
+                        <li><a href="/contacts/" data-i18n="navigation.contacts"></a></li>
+                    </ul>
+                </nav>
+                <div class="header-mobile-lang">
+                    <button type="button">
+                        <span class="current-lang"></span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="language-mobile-dropdown">
+                        <span class="lang-option" data-lang="en">En</span>
+                        <span class="lang-option" data-lang="az">Az</span>
+                        <span class="lang-option" data-lang="ru">Ru</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</header>
+<main class="main contacts-main">
+    <section class="hero">
+        <div class="container">
+            <div class="hero-inner">
+                <h1 class="main-title contacts-title" data-i18n="contacts.title"></h1>
+                <p class="main-subtitle contacts-subtitle" data-i18n="contacts.subtitle"></p>
+            </div>
+        </div>
+    </section>
+
+    <section class="contacts">
+        <div class="container">
+            <div class="contacts-inner">
+                <div class="contacts-form">
+                    <h3 data-i18n="contacts.getInTouch"></h3>
+                    <form>
+                        <div class="form-input">
+                            <label for="name" data-i18n="contacts.fullName"></label>
+                            <input type="text" id="name" name="name" autocomplete="name" data-i18n-placeholder="contacts.fullName">
+                            <p class="name-error" data-i18n="contacts.nameError"></p>
+                        </div>
+                        <div class="form-input">
+                            <label for="email" data-i18n="contacts.email"></label>
+                            <input type="email" id="email" name="email" autocomplete="email" data-i18n-placeholder="contacts.emailPlaceholder">
+                            <p class="mail-error" data-i18n="contacts.emailError"></p>
+                        </div>
+                        <div class="form-input">
+                            <label for="phone" data-i18n="contacts.phone"></label>
+                            <input type="tel" id="phone" name="phone" autocomplete="phone" data-i18n-placeholder="contacts.phonePlaceholder">
+                            <p class="phone-error" data-i18n="contacts.phoneError"></p>
+                        </div>
+                        <div class="form-input">
+                            <label for="interest" data-i18n="contacts.interest"></label>
+                            <select id="interest" name="interest" autocomplete="interest">
+                                <option value="" data-i18n="contacts.selectLesson"></option>
+                                <option value="singing" data-i18n="contacts.singing"></option>
+                                <option value="guitar" data-i18n="contacts.guitar"></option>
+                                <option value="piano" data-i18n="contacts.piano"></option>
+                                <option value="drums" data-i18n="contacts.drums"></option>
+                                <option value="violin" data-i18n="contacts.violin"></option>
+                                <option value="other" data-i18n="contacts.other"></option>
+                            </select>
+                            <p class="interest-error" data-i18n="contacts.interestError"></p>
+                        </div>
+                        <div class="form-input">
+                            <label for="message" data-i18n="contacts.message"></label>
+                            <textarea id="message" rows="4"  data-i18n-placeholder="contacts.writeMessage"></textarea>
+                        </div>
+
+                        <button type="submit" class="button" data-i18n="contacts.sendMessage"></button>
+                    </form>
+                </div>
+                <div class="contacts-info">
+                    <div class="contacts-info-inner">
+                        <h3 data-i18n="contacts.contactInfo"></h3>
+                        <div class="contacts-info-items">
+                            <div class="contacts-info-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <a href="https://maps.app.goo.gl/LNjek9a7YsN31x1u6" target="_blank">
+                                    <h4 data-i18n="contacts.address"></h4>
+                                    <p>Izzat Nabiyev St, Baku, Azerbaijan</p>
+                                </a>
+                            </div>
+                            <div class="contacts-info-item">
+                                <i class="fas fa-phone-alt"></i>
+                                <a href="tel:+9943192021">
+                                    <h4 data-i18n="contacts.phone"></h4>
+                                    <p>+994 10 319 20 21</p>
+                                </a>
+                            </div>
+                            <div class="contacts-info-item">
+                                <i class="fas fa-envelope"></i>
+                                <a href="mailto:imec@imec-school.com">
+                                    <h4 data-i18n="contacts.email"></h4>
+                                    <p>imec@imec-school.com</p>
+                                </a>
+                            </div>
+                            <div class="contacts-info-item">
+                                <i class="fas fa-clock"></i>
+                                <div>
+                                    <h4 data-i18n="contacts.hours"></h4>
+                                    <p data-i18n="contacts.hoursDetail.weekdays"></p>
+                                    <p data-i18n="contacts.hoursDetail.saturday"></p>
+                                    <p data-i18n="contacts.hoursDetail.sunday"></p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contacts-info-map">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3630.058652466233!2d49.819992076419!3d40.35956605911595!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40307dbb807d73f9%3A0x67cdfcd4df5344a9!2sIMEC!5e1!3m2!1sen!2saz!4v1755974939346!5m2!1sen!2saz"
+                                width="100%"
+                                height="174px"
+                                style="border:0;"
+                                allowfullscreen=""
+                                loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+<footer class="footer">
+    <div class="container">
+        <div class="footer-grids">
+            <div class="footer-grid">
+                <a href="/" class="footer-logo">
+                    <img src="/assets/images/logo.svg" loading="lazy" alt="footer logo">
+                </a>
+                <p data-i18n="footer.description"></p>
+                <div class="footer-social">
+                    <a href="https://www.facebook.com/imec.az/" target="_blank">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="https://www.instagram.com/imec.az/" target="_blank">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="#">
+                        <i class="fab fa-youtube"></i>
+                    </a>
+                    <a href="https://wa.me/+994103192021" target="_blank">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-grid">
+                <h4 class="footer-grid-title" data-i18n="footer.quickLinks"></h4>
+                <ul class="footer-grid-lists">
+                    <li><a href="/" data-i18n="navigation.home"></a></li>
+                    <li><a href="/about/" data-i18n="navigation.about"></a></li>
+                    <li><a href="/lessons/" data-i18n="navigation.lessons"></a></li>
+                    <li><a href="/teachers/" data-i18n="navigation.teachers"></a></li>
+                    <li><a href="/concerts/" data-i18n="navigation.concerts"></a></li>
+                    <li><a href="/bands/" data-i18n="navigation.bands"></a></li>
+                    <li><a href="/contacts/" data-i18n="navigation.contacts"></a></li>
+                </ul>
+            </div>
+            <div class="footer-grid">
+                <h4 class="footer-grid-title" data-i18n="footer.popularClasses"></h4>
+                <ul class="footer-grid-lists">
+                    <li><a href="/lessons/piano/" data-i18n="contacts.piano"></a></li>
+                    <li><a href="/lessons/guitar/" data-i18n="contacts.guitar"></a></li>
+                    <li><a href="/lessons/violin/" data-i18n="contacts.violin"></a></li>
+                    <li><a href="/lessons/drums/" data-i18n="contacts.drums"></a></li>
+                    <li><a href="/lessons/singing/" data-i18n="contacts.singing"></a></li>
+                </ul>
+            </div>
+            <div class="footer-grid">
+                <h4 class="footer-grid-title" data-i18n="footer.contactInfo"></h4>
+                <ul class="footer-grid-lists">
+                    <li>
+                        <a href="https://maps.app.goo.gl/LNjek9a7YsN31x1u6" target="_blank">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Izzat Nabiyev St, Baku, Azerbaijan</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="tel:+994103192021">
+                            <i class="fas fa-phone-alt"></i>
+                            <span>+994 10 319 20 21</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="mailto:imec@imec-school.com">
+                            <i class="fas fa-envelope"></i>
+                            <span>imec@imec-school.com</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-copy">
+            <p data-i18n="footer.copyright">© 2025 International Music Education Center. All rights reserved.</p>
+        </div>
+    </div>
+</footer>
+</body>
+</html>
