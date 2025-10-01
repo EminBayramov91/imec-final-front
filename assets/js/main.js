@@ -78,6 +78,16 @@ const languageFunction = (button, icon, dropdown) => {
             applyTranslations(savedLang)
         }
     });
+
+    window.addEventListener("pageshow", () => {
+        const savedLang = localStorage.getItem("site-lang") || "en";
+        const currentLangEl = document.querySelector(".current-lang");
+        if (savedLang && currentLangEl) {
+            currentLangEl.textContent = savedLang.toUpperCase();
+            applyTranslations(savedLang);
+        }
+    });
+
 };
 
 
@@ -219,6 +229,10 @@ const formValidation = () => {
             if (!isValid) return;
 
             popupFunction(true, false, false);
+            // setTimeout(() => {
+            //     popupFunction(false, true, false);
+            // }, 2000)
+
 
 
             const formData = {
@@ -232,7 +246,7 @@ const formValidation = () => {
 
 
             try {
-                const res = await fetch("https://localhost:3000/api/contact", {
+                const res = await fetch("https://api.imec-school.com/api/contact", {
                     method: "POST",
                     headers: {"Content-Type": "application/json"},
                     body: JSON.stringify(formData),
@@ -243,8 +257,6 @@ const formValidation = () => {
                 }
 
                 const result = await res.json();
-                console.log(result);
-
                 
                 popupFunction(false, true, false);
 

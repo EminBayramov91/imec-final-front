@@ -19,7 +19,7 @@
   },
   "home": {
     "hero": {
-      "title": "Beynəlxalq Musiqi Təhsil Mərkəzi",
+      "title": "Beynəlxalq Musiqi Tədris Mərkəzi",
       "subtitle": "Bakının mərkəzində peşəkar rəhbərliklə musiqi istedadınızı kəşf edin",
       "cta": "Səfərinizi Başlayın"
     },
@@ -66,6 +66,10 @@
     },
     "teachers": {
       "title": "Müəllimlərimiz",
+      "arif": {
+        "position": "Drum Instructor",
+        "description": "Session pianist for major artists. Focusing on practical skills and musicality."
+      },
       "leyla": {
         "position": "Vokal Müəllimi",
         "description": "15 illik tədris təcrübəsi olan klassik cəhətdən təlim keçmiş soprano."
@@ -327,6 +331,14 @@
       "group": "Qrup",
       "online": "Onlayn"
     },
+    "kubra": {
+      "position": "Viola və Alto Müəllimi",
+      "description": "Viola və alto üzrə musiqiçi və müəllim, şagirdlərə Siniti Suzuki metodu vasitəsilə musiqi istedadını aşkar etməyə kömək edir və onları klassik musiqi və ansambl ifası ilə maraqlandırır."
+    },
+    "arif": {
+      "position": "Zərb Alətləri Müəllimi",
+      "description": "3 il təcrübəyə malik çoxşaxəli zərb alətləti müəllimi. Rok, caz və funk janrlarında ixtisaslaşıb, koordinasiya, temp hissi və yaradıcı qruv inkişafına diqqət yetirir."
+    },
     "leyla": {
       "position": "Vokal Müəllimi",
       "description": "15 illik tədris təcrübəsi olan klassik cəhətdən təlim keçmiş soprano. Vokal texnikası, nəfəs nəzarəti və ifaya hazırlıq ixtisaslaşıb."
@@ -366,5 +378,124 @@
     "popularClasses": "Populyar Dərslər",
     "contactInfo": "Əlaqə Məlumatı",
     "copyright": "© 2025 Beynəlxalq Musiqi Təhsil Mərkəzi. Bütün hüquqlar qorunur."
+  },
+  "arif": {
+    "position": "Zərb Alətləri Müəllimi",
+    "hero": {
+      "title": "Zərb Alətləri Müəllimi: Arif İmanov",
+      "genres": "Rok, Caz, Funk",
+      "experience": "3 ildən çox təcrübə",
+      "achievement": "Eurovision 2025 İştirakçısı",
+      "button": "Dərsə Yazıl"
+    },
+    "about": {
+      "title": "Arif Haqqında",
+      "text": "Arif İmanov 3 ildən çox müəllimlik təcrübəsi olan peşəkar barabançı və pedaqoqdur, son bir il yarım IMEC-də də dərs deyir. O, Eurovision 2025-də Mamamagama ilə çıxış etmiş və Groove In Spires ilə albom hazırlamışdır. Səhnə təcrübəsi ilə yanaşı, barabanların yazılması, redaktə edilməsi və istehsalı sahəsində güclü studiya biliklərinə malikdir. Dərslərində Arif təknikaya, enerjiyə və yanaşmaya diqqət yetirməklə yanaşı, həm də şagirdlərə barabanları eşq ilə çalmaq üçün ilham verir - öyrənməni həm mənalı, həm də maraqlı edir."
+    },
+    "philosophy": {
+      "title": "Tədris Fəlsəfəsi",
+      "text": "\"Mənim məqsədim möhkəm texniki əsas qoyarkən barabana olan eşqi oyatmaqdır. İnanıram ki, enerji və düzgün yanaşma texnika qədər vacibdir. Hər şagirdin musiqi maraqlarına uyğun dərsləri fərdiləşdirirəm, eyni zamanda onların çoxşaxəli barabançı olmaq üçün lazım olan bacarıqları inkişaf etdirdiyinə əmin oluram. İlk dərsdən etibarən sevdiyiniz musiqiləri ifa edəcəyik, hər dərsi həm təlim, həm də ilham verici edəcəyik.\""
+    },
+    "specializations": {
+      "title": "İxtisaslar",
+      "items": [
+        "Baraban dəsti texnikası və koordinasiyası",
+        "Ritm və temp inkişafı",
+        "Qruv və hiss inkişafı",
+        "Studiya yazısı və istehsalı",
+        "Canlı ifa bacarıqları",
+        "Barabançılar üçün musiqi nəzəriyyəsi"
+      ]
+    },
+    "experience": {
+      "title": "Təcrübə və nailiyyətlər",
+      "items": [
+        "Eurovision 2025-də Mamamagama ilə iştirak",
+        "Groove In Spires ilə albom istehsalı",
+        "IMEC-də baraban müəllimi",
+        "Studiya yazısı mütəxəssisi"
+      ]
+    },
+    "lessons": {
+      "title": "Dərs Məlumatı",
+      "style": {
+        "title": "Tədris Üslubu",
+        "items": [
+          "Eşq əsaslı öyrənmə yanaşması",
+          "Ritm və temp inkişafı",
+          "Studiya yazısı texnikaları",
+          "İfa enerjisi məşqi"
+        ]
+      },
+      "availability": {
+        "title": "Məşğuliyyət",
+        "items": [
+          "Çərşənbə axşamı: 18:00-a qədər",
+          "Çərşənbə: 15:00-a qədər",
+          "Cümə: 18:00-a qədər",
+          "Şənbə: 18:00-a qədər"
+        ]
+      },
+      "button": "Sınaq Dərsi"
+    }
+  },
+  "kubra": {
+    "hero": {
+      "title": "Skripka və Alto Müəllimi: Kübra Bayramova",
+      "genres": "Klassik, Ansambl, Suzuki Metodu",
+      "experience": "Peşəkar Tədris Təcrübəsi",
+      "achievement": "Bakı Musiqi Akademiyası Məzunu",
+      "button": "Dərsə Yazıl"
+    },
+    "about": {
+      "title": "Kübra Haqqında",
+      "text": "Kübra Bayramova skripka və alto təlimi üzrə ixtisaslaşmış pedaqoq və musiqiçidir. O, Bakı Musiqi Akademiyasını Alto (Skripka) ixtisası üzrə bitirmişdir və həm yeni başlayanlar, həm də təcrübəli şagirdlərlə işləmə təcrübəsinə malikdir. İşində Kübra alət təlimini eşitin inkişafı və paralel solfej təhsili ilə birləşdirir, tələbələr üçün möhkəm musiqi əsası qoyur. Tədris fəaliyyətindən əlavə, Kübra orkestr konsertlərində və layihələrdə iştirak edir, bu da onun ifa təcrübəsini zənginləşdirir. Kübra həmçinin musiqi terapiyası sahəsində təcrübəyə malikdir, xüsusi təhsil ehtiyacı olan uşaqlarda musiqi bacarıqlarının və emosional qavrayışın inkişafına kömək edir."
+    },
+    "philosophy": {
+      "title": "Tədris Fəlsəfəsi",
+      "text": "\"İnanıram ki, hər şagird unikaldır və düzgün yanaşma ilə öz musiqi istedadını aça bilər. İşimdə Siniti Suzuki metodundan istifadə edirəm, bu metod musiqi qavrayışının təbii prinsiplərinə əsaslanır - eynilə uşaqların ana dillərini öyrənməsi kimi. Məqsədim skripka çalmağın öyrənilməsinin təsirli olmasından əlavə, həm də sevinc və əminlik gətirən ilhamverici bir proses olacağı bir mühit yaratmaqdır.\""
+    },
+    "specializations": {
+      "title": "İxtisaslar",
+      "items": [
+        "Sıfırdan skripka və alto dərsləri",
+        "Klassik musiqi repertuarı",
+        "Musiqi inkişafının əsası kimi solfej",
+        "Siniti Suzuki metodikası",
+        "Musiqi terapiyası və xüsusi ehtiyacı olan uşaqlarla iş",
+        "Ansambl ifa bacarıqları"
+      ]
+    },
+    "experience": {
+      "title": "Təhsil və İxtisaslar",
+      "items": [
+        "Bakı Musiqi Akademiyası, 'Alto (Skripka)' ixtisası",
+        "Siniti Suzuki metodikası üzrə əlavə master-klasslar",
+        "Musiqi terapiyası sahəsində praktiki təcrübə",
+        "Orkestr ifa təcrübəsi"
+      ]
+    },
+    "lessons": {
+      "title": "Dərs Məlumatı",
+      "style": {
+        "title": "Tədris Üslubu",
+        "items": [
+          "Siniti Suzuki metoduna uyğun tədris",
+          "Hər şagirdə fərdi yanaşma",
+          "Texnika və musiqilik birləşməsi",
+          "Eşitmə və ritm hissinin inkişafı"
+        ]
+      },
+      "availability": {
+        "title": "Məşğuliyyət",
+        "items": [
+          "Dərslər IMEC məktəbi vasitəsilə onlayn mövcuddur",
+          "Çevik cədvəl",
+          "Fərdi dərs planları",
+          "Tərəqqinin izlənməsi"
+        ]
+      },
+      "button": "Sınaq Dərsi"
+    }
   }
 }

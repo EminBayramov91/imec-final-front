@@ -66,6 +66,10 @@
     },
     "teachers": {
       "title": "Our Teachers",
+      "arif": {
+        "position": "Drum Instructor",
+        "description": "Session pianist for major artists. Focusing on practical skills and musicality."
+      },
       "leyla": {
         "position": "Vocal Coach",
         "description": "Classically trained soprano with 15 years of teaching experience."
@@ -293,6 +297,9 @@
       }
     },
     "teachers": {
+      "arif": {
+        "position": "Drum teacher"
+      },
       "leyla": {
         "position": "Vocal teacher"
       },
@@ -325,6 +332,14 @@
       "private": "Private",
       "group": "Group",
       "online": "Online"
+    },
+    "kubra": {
+      "position": "Violin Teacher",
+      "description": "Musician and teacher of violin and viola, helping students discover their musical talent through the Shinichi Suzuki method and engaging them with classical music and ensemble performance."
+    },
+    "arif": {
+      "position": "Drum Teacher",
+      "description": "Versatile drummer with 3 years of teaching experience. Specializes in rock, jazz, and funk genres, focusing on coordination, timing, and creative groove development."
     },
     "leyla": {
       "position": "Vocal Teacher",
@@ -365,5 +380,124 @@
     "popularClasses": "Popular Classes",
     "contactInfo": "Contact Info",
     "copyright": "© 2025 International Music Education Center. All rights reserved."
+  },
+  "arif": {
+    "position": "Drum Teacher",
+    "hero": {
+      "title": "Drum Teacher: Arif Imanov",
+      "genres": "Rock, Jazz, Funk",
+      "experience": "3+ Years Teaching Experience",
+      "achievement": "Eurovision 2025 Performer",
+      "button": "Book a Lesson"
+    },
+    "about": {
+      "title": "About Arif",
+      "text": "Arif Imanov is a professional drummer and educator with over 3 years of private teaching experience, and for the past year and a half has also been teaching at IMEC. He has performed at Eurovision 2025 with Mamamagama and produced an album with Groove In Spires. Alongside stage experience, he has strong studio expertise in recording, editing, and producing drums. In his lessons, Arif not only focuses on proper technique, energy, and approach, but also inspires students to play drums with passion — making learning both meaningful and exciting."
+    },
+    "philosophy": {
+      "title": "Teaching Philosophy",
+      "text": "\"My goal is to ignite passion for drumming while building a solid technical foundation. I believe that energy and proper approach are just as important as technique. I customize lessons to match each student's musical interests while ensuring they develop the skills needed to become versatile drummers. We'll play the music you love from the very first lesson, making every session both educational and inspiring.\""
+    },
+    "specializations": {
+      "title": "Specializations",
+      "items": [
+        "Drum set technique and coordination",
+        "Rhythm and timing development",
+        "Groove and feel development",
+        "Studio recording and production",
+        "Live performance skills",
+        "Music theory for drummers"
+      ]
+    },
+    "experience": {
+      "title": "Experience & Credentials",
+      "items": [
+        "Eurovision 2025 Performer with Mamamagama",
+        "Album production with Groove In Spires",
+        "IMEC Drum Instructor",
+        "Studio Recording Specialist"
+      ]
+    },
+    "lessons": {
+      "title": "Lesson Information",
+      "style": {
+        "title": "Teaching Style",
+        "items": [
+          "Passion-driven learning approach",
+          "Rhythm and timing development",
+          "Studio recording techniques",
+          "Performance energy coaching"
+        ]
+      },
+      "availability": {
+        "title": "Availability",
+        "items": [
+          "Tuesday: till 6 PM",
+          "Wednesday: till 3 PM",
+          "Friday: till 6 PM",
+          "Saturday: till 6 PM"
+        ]
+      },
+      "button": "Trial Lesson"
+    }
+  },
+  "kubra": {
+    "hero": {
+      "title": "Violin and Viola Teacher: Kubra Bairamova",
+      "genres": "Classical, Ensemble, Suzuki Method",
+      "experience": "Professional Teaching Experience",
+      "achievement": "Baku Music Academy Graduate",
+      "button": "Book a Lesson"
+    },
+    "about": {
+      "title": "About Kubra",
+      "text": "Kubra Bairamova is a pedagogue and musician specializing in teaching violin and viola. She graduated from the Baku Music Academy with a degree in Viola (Violin) and has experience teaching both beginners and advanced students. In her work, Kubra combines instrument training with ear development and parallel solfeggio study, building a solid musical foundation for students. Beyond teaching, she participates in orchestral concerts and projects, enriching her performance experience. Kubra also has experience in music therapy, helping develop musical skills and emotional perception in children with special educational needs."
+    },
+    "philosophy": {
+      "title": "Teaching Philosophy",
+      "text": "\"I believe that every student is unique and capable of revealing their musical talent with the right approach. In my work, I use the Shinichi Suzuki method, which is based on the principles of natural music perception - just as children learn their native language. My goal is to create an atmosphere where learning to play the violin will be not only effective but also an inspiring process that brings joy and confidence.\""
+    },
+    "specializations": {
+      "title": "Specializations",
+      "items": [
+        "Violin and viola lessons from scratch",
+        "Classical music repertoire",
+        "Solfeggio as a basis for musical development",
+        "Shinichi Suzuki methodology",
+        "Music therapy and work with children with special needs",
+        "Ensemble performance skills"
+      ]
+    },
+    "experience": {
+      "title": "Education and Qualifications",
+      "items": [
+        "Baku Music Academy, specialty 'Viola/Violin'",
+        "Additional master classes in Shinichi Suzuki methodology",
+        "Practical experience in music therapy",
+        "Orchestral performance experience"
+      ]
+    },
+    "lessons": {
+      "title": "Lesson Information",
+      "style": {
+        "title": "Teaching Style",
+        "items": [
+          "Teaching according to the Shinichi Suzuki method",
+          "Individual approach to each student",
+          "Combination of technique and musicality",
+          "Development of hearing and sense of rhythm"
+        ]
+      },
+      "availability": {
+        "title": "Availability",
+        "items": [
+          "Lessons available online through IMEC school",
+          "Flexible scheduling",
+          "Individual lesson plans",
+          "Progress tracking"
+        ]
+      },
+      "button": "Trial Lesson"
+    }
   }
 }

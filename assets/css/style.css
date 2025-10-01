@@ -1437,6 +1437,19 @@ button {
     background-repeat: no-repeat
 }
 
+.hero-arif-teacher {
+    background: linear-gradient(#0009, #0009), url(../images/arif-drum.jpg);
+    background-size: cover;
+    background-position: 50% 30%;
+    background-repeat: no-repeat
+}
+
+.hero-kubra-teacher {
+    background: linear-gradient(#0009, #0009), url(../images/kubra.jpg);
+    background-size: cover;
+    background-position: 50% 30%;
+    background-repeat: no-repeat
+}
 .hero-vocal-teacher {
     background: linear-gradient(#0009, #0009), url(../images/Leyla.jpg);
     background-size: cover;
@@ -1529,7 +1542,6 @@ button {
 
 .event-description-inner {
     display: flex;
-    align-items: center;
     gap: 32px
 }
 
