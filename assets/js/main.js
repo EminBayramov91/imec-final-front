@@ -1,9 +1,11 @@
+let currentLanguage = "en";
 const languageFunction = (button, icon, dropdown) => {
     const langBtn = document.querySelector(button);
     const btnArrow = document.querySelector(icon);
     const langDropdown = document.querySelector(dropdown);
     const currentLang = langBtn.querySelector(".current-lang");
     const langOptions = langDropdown.querySelectorAll(".lang-option");
+
 
     langBtn.addEventListener('click', (event) => {
         event.stopPropagation();
@@ -65,6 +67,7 @@ const languageFunction = (button, icon, dropdown) => {
             localStorage.setItem("site-lang", selectedLang);
 
             applyTranslations(selectedLang);
+            currentLanguage = selectedLang;
 
             langDropdown.classList.remove('active-dropdown');
             btnArrow.classList.remove('active-icon');
@@ -76,6 +79,7 @@ const languageFunction = (button, icon, dropdown) => {
         if (savedLang && currentLang) {
             currentLang.textContent = savedLang.toUpperCase();
             applyTranslations(savedLang)
+            currentLanguage = savedLang;
         }
     });
 
@@ -85,6 +89,7 @@ const languageFunction = (button, icon, dropdown) => {
         if (savedLang && currentLangEl) {
             currentLangEl.textContent = savedLang.toUpperCase();
             applyTranslations(savedLang);
+            currentLanguage = savedLang;
         }
     });
 
@@ -133,18 +138,31 @@ const popupFunction = (showSpinner = false, showSuccess = false, showError = fal
     modalError.style.display = 'none';
     modalText.textContent = '';
 
+
     if (showSpinner) {
         modal.style.display = 'flex';
         modalSpinner.style.display = 'block';
-        modalText.textContent = '⏳ Form is submitting! Please wait...';
+        modalText.textContent = currentLanguage === "en"
+            ? '⏳ Form is submitting! Please wait...'
+            : currentLanguage === "ru"
+                ? '⏳ Форма отправляется! Пожалуйста, подождите...'
+                : '⏳ Forma göndərilir! Zəhmət olmasa, gözləyin...';
     } else if (showSuccess) {
         modal.style.display = 'flex';
         modalSuccess.style.display = 'block';
-        modalText.textContent = '✅ Form submitted successfully!';
+        modalText.textContent = currentLanguage === "en"
+            ? '✅ Form submitted successfully!'
+            : currentLanguage === "ru"
+                ? '✅ Форма успешно отправлена!'
+                : '✅ Formф uğurla göndərildi!';
     } else if (showError) {
         modal.style.display = 'flex';
         modalError.style.display = 'block';
-        modalText.textContent = '❌ Error: Could not submit form. Please try again.';
+        modalText.textContent = currentLanguage === "en"
+            ? '❌ Error: Could not submit form. Please try again.'
+            : currentLanguage === "ru"
+                ? '❌ Ошибка: Не удалось отправить форму. Пожалуйста, попробуйте снова.'
+                : '❌ Xəta: Forma göndərilə bilmədi. Zəhmət olmasa, yenidən cəhd edin.';
     } else {
         modal.style.display = 'none';
     }
@@ -222,28 +240,19 @@ const formValidation = () => {
                 selectInput.classList.remove('input-error');
                 selectErrorText.style.display = 'none';
             }
-            if (message.value === "") {
-                message.value = "No text message!";
-            }
 
             if (!isValid) return;
 
             popupFunction(true, false, false);
-            // setTimeout(() => {
-            //     popupFunction(false, true, false);
-            // }, 2000)
-
-
 
             const formData = {
                 name: nameInput.value,
                 email: mailInput.value,
                 phone: phoneInput.value,
                 interest: selectInput.value,
-                message: message.value,
+                message: message.value === "" ? "No text message!": message.value,
+                language: currentLanguage
             };
-
-
 
             try {
                 const res = await fetch("https://api.imec-school.com/api/contact", {
