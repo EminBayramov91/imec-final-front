@@ -263,6 +263,13 @@
         "date": "June 1, 2023, 5:00 PM",
         "location": "Orpheus Concert Hall, Central St., 15",
         "price": "50 AZN"
+      },
+      "halloweenParty": {
+        "name": "HALLOWEEN PARTY",
+        "performers": "Various artists and talents",
+        "date": "October 24, 17:00",
+        "location": "European Azerbaijan School",
+        "price": "20 AZN"
       }
     },
     "cta": {
@@ -333,6 +340,10 @@
       "group": "Group",
       "online": "Online"
     },
+    "gulshen": {
+      "position": "Piano Teacher",
+      "description": "Concert pianist with over 20 years of teaching experience, specializing in classical repertoire and preparing students for competitions and concerts through the development of artistic perception and technical mastery."
+    },
     "kubra": {
       "position": "Violin Teacher",
       "description": "Musician and teacher of violin and viola, helping students discover their musical talent through the Shinichi Suzuki method and engaging them with classical music and ensemble performance."
@@ -345,9 +356,9 @@
       "position": "Vocal Teacher",
       "description": "Classically trained soprano with 15 years of teaching experience. Specializes in vocal technique, breathing control, and performance preparation."
     },
-    "emin": {
-      "position": "Guitar Teacher",
-      "description": "Professional guitarist with international performance experience. Expert in classical, flamenco, and contemporary guitar styles."
+    "vagif": {
+      "position": "Guitar and Music Production Teacher",
+      "description": "Professional musician and multi-instrumentalist with over 10 years of stage experience, specializing in guitar, vocals, and music production. Helps students develop technical skills and industry knowledge for success on stage and in the studio through practical and creative approach."
     },
     "nigar": {
       "position": "Piano Instructor",
@@ -385,7 +396,7 @@
     "position": "Drum Teacher",
     "hero": {
       "title": "Drum Teacher: Arif Imanov",
-      "genres": "Rock, Jazz, Funk",
+      "genres": "Rock, Pop, Jazz, Funk",
       "experience": "3+ Years Teaching Experience",
       "achievement": "Eurovision 2025 Performer",
       "button": "Book a Lesson"
@@ -498,6 +509,239 @@
         ]
       },
       "button": "Trial Lesson"
+    }
+  },
+  "gulshen": {
+    "hero": {
+      "title": "Piano Teacher: Gulshen Mehtieva",
+      "genres": "Classical Music, Piano Duets",
+      "experience": "Over 20 years of teaching and accompanist experience",
+      "achievement": "Graduate of Baku Music Academy",
+      "button": "Book a Lesson"
+    },
+    "about": {
+      "title": "About Gulshen",
+      "text": "Gulshen Mehtieva is a concert pianist with over twenty years of teaching and accompanist experience. She is the founder of the piano duo 'Elegia Piano', which performs at various concert venues presenting works from the classical repertoire. Currently collaborating with the digital platform Mikpro, actively developing performing activities in the online space. Recordings of classical works performed by Gulshen Mehtieva are available on all major music internet resources."
+    },
+    "philosophy": {
+      "title": "Teaching Philosophy",
+      "text": "\"My teaching practice is based on the belief that studying music is not only a path to mastering an instrument but also to personal development. The piano cultivates discipline, attention, and perseverance, while simultaneously opening up space for imagination and inner freedom.\""
+    },
+    "specializations": {
+      "title": "Specializations",
+      "items": [
+        "Teaching music notation and sight-reading",
+        "Concert performance of classical piano repertoire",
+        "Preparing students for competitions, concerts, and public performances",
+        "Organization and participation in piano duets and ensembles",
+        "Development of imaginative and artistic music perception",
+        "Formation of technical skills and revelation of individuality"
+      ]
+    },
+    "experience": {
+      "title": "Education and Qualifications",
+      "items": [
+        "School-studio at the Baku Music Academy named after Uzeyir Hajibeyov",
+        "Baku Music Academy named after Uzeyir Hajibeyli",
+        "Over 20 years of teaching experience",
+        "Accompanist activity",
+        "Founder of the piano duo 'Elegia Piano'"
+      ]
+    },
+    "lessons": {
+      "title": "Lesson Information",
+      "style": {
+        "title": "Teaching Style",
+        "items": [
+          "Development of imaginative and artistic music perception",
+          "Formation of technical skills",
+          "Revealing the individuality of each student",
+          "Preparation for public performances"
+        ]
+      },
+      "availability": {
+        "title": "Availability",
+        "items": [
+          "Individual approach to each student",
+          "Preparation for competitions and concerts"
+        ]
+      },
+      "button": "Trial Lesson"
+    }
+  },
+  "vagif": {
+    "hero": {
+      "title": "Guitar and Music Production Teacher: Vagif Hajiyev",
+      "genres": "Pop, R&B, Funk, Hip-Hop, Neo Soul",
+      "experience": "Over 3 years of teaching experience",
+      "achievement": "Over 10 years of professional stage experience",
+      "button": "Book a Lesson"
+    },
+    "about": {
+      "title": "About Vagif",
+      "text": "Vagif is a professional musician, multi-instrumentalist, and educator with over 10 years of stage experience. He has performed on major stages in Azerbaijan and Turkey, and regularly collaborates with well-known artists. As a professional singer, Vagif has released his own songs and original compositions on music platforms, establishing himself not only as a performer but also as a creator. Alongside his strong background in live performance, he has extensive studio expertise, working on arrangements, soundtracks, and productions for large-scale projects. In his lessons, Vagif shares both technical skills and real industry knowledge, helping students grow into versatile and confident musicians."
+    },
+    "philosophy": {
+      "title": "Teaching Philosophy",
+      "text": "\"My mission is to inspire students to create and perform with confidence while developing a solid technical foundation. I believe music education should be both practical and creative — connecting technique with real-world performance and production experience. From the first lesson, students will explore the music they love while building the skills needed to succeed on stage and in the studio.\""
+    },
+    "specializations": {
+      "title": "Specializations",
+      "items": [
+        "Guitar technique and performance",
+        "Professional vocal performance and interpretation",
+        "Music arrangement for large projects",
+        "Live performance skills",
+        "Studio recording, mixing & mastering",
+        "Songwriting and composition"
+      ]
+    },
+    "experience": {
+      "title": "Experience & Credentials",
+      "items": [
+        "10+ years of professional stage experience in Azerbaijan and Turkey",
+        "Performer on major stages and live events",
+        "Released original songs and compositions on streaming platforms",
+        "Collaborations with well-known artists",
+        "Extensive experience in arranging and producing for large projects",
+        "Music teacher at the first modern music school in Baku",
+        "Founder of a professional recording studio"
+      ]
+    },
+    "lessons": {
+      "title": "Lesson Information",
+      "style": {
+        "title": "Teaching Style",
+        "items": [
+          "Passion-driven, student-focused learning",
+          "Emphasis on creativity and self-expression",
+          "Professional insights into performance and studio work",
+          "Tailored lessons in guitar and music production"
+        ]
+      },
+      "availability": {
+        "title": "Availability",
+        "items": [
+          "Lessons available online and offline",
+          "Individual approach to each student",
+          "Preparation for performances and studio work",
+          "Development of skills for the modern music industry"
+        ]
+      },
+      "button": "Trial Lesson"
+    }
+  },
+  "spring_concert": {
+    "hero": {
+      "subtitle": "Concert",
+      "title": "Spring Piano Evening",
+      "date": "May 15, 2023, 6:00 PM",
+      "location": "Main Hall, Music St., 24",
+      "ticket": "Free",
+      "button": "Get Ticket"
+    },
+    "about": {
+      "title": "Event Description",
+      "text": "Join us for an enchanting evening of piano music performed by the talented students of Elena Petrova. This concert showcases the progress and achievements of our piano students, ranging from beginners to advanced performers. The program includes classical masterpieces, contemporary compositions, and student originals."
+    },
+    "highlights": {
+      "title": "Highlights",
+      "items": [
+        "Performances by students of all ages and skill levels",
+        "Special guest performance by Elena Petrova",
+        "Reception with light refreshments after the concert",
+        "Opportunity to meet the performers"
+      ]
+    },
+    "information": {
+      "title": "Important Information",
+      "items": [
+        "Doors open 30 minutes before the performance",
+        "Recommended for ages 12 and up",
+        "Wheelchair accessible venue"
+      ]
+    },
+    "details": {
+      "title": "Event Details",
+      "date_time": {
+        "title": "Date & Time",
+        "items": [
+          "May 15, 2023",
+          "6:00 PM - 8:30 PM"
+        ]
+      },
+      "location": {
+        "title": "Location",
+        "items": [
+          "Main Hall",
+          "Music St., 24"
+        ],
+        "button": "View on map"
+      },
+      "tickets": {
+        "title": "Tickets",
+        "items": [
+          "Free admission",
+          "Limited seating available"
+        ]
+      },
+      "button": "Reserve Your Spot"
+    }
+  },
+  "halloween_party": {
+    "hero": {
+      "subtitle": "Event",
+      "title": "HALLOWEEN PARTY",
+      "date": "October 24, 17:00",
+      "location": "European Azerbaijan School",
+      "ticket": "20 AZN",
+      "button": "Get Ticket"
+    },
+    "about": {
+      "title": "Event Description",
+      "text": "Theatrical performances, live music and talent, festive atmosphere. Music, Theatre, Halloween. All in one place."
+    },
+    "highlights": {
+      "title": "Highlights",
+      "items": [
+        "Theatrical performances",
+        "Live music",
+        "Talent shows",
+        "Festive Halloween atmosphere"
+      ]
+    },
+    "information": {
+      "title": "Important Information",
+      "items": [
+        "Festive dress code welcomed",
+        "Limited tickets available",
+        "Event for all ages"
+      ]
+    },
+    "details": {
+      "title": "Event Details",
+      "date_time": {
+        "title": "Date & Time",
+        "items": [
+          "October 24",
+          "5:00 PM - 9:00 PM"
+        ]
+      },
+      "location": {
+        "title": "Location",
+        "items": [
+          "European Azerbaijan School"
+        ],
+        "button": "View on map"
+      },
+      "tickets": {
+        "title": "Tickets",
+        "items": [
+          "Price: 20 AZN",
+          "Advance registration"
+        ]
+      },
+      "button": "Reserve Your Spot"
     }
   }
 }

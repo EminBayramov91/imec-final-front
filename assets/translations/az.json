@@ -264,6 +264,13 @@
         "date": "1 İyun 2023, saat 17:00",
         "location": "Orfey Konsert Zalı, Mərkəzi küç., 15",
         "price": "50 AZN"
+      },
+      "halloweenParty": {
+        "name": "HALLOWEEN PARTY",
+        "performers": "Müxtəlif ifaçılar və istedadlar",
+        "date": "24 Oktyabr, 17:00",
+        "location": "European Azerbaijan School",
+        "price": "20 AZN"
       }
     },
     "cta": {
@@ -331,6 +338,10 @@
       "group": "Qrup",
       "online": "Onlayn"
     },
+    "gulshen": {
+      "position": "Fortepiano Müəllimi",
+      "description": "20 ildən çox tədris təcrübəsi olan konsert pianoçusu, klassik repertuar və bədii qavrayışın və texniki məharətin inkişafı vasitəsilə şagirdləri müsabiqə və konsertlərə hazırlamaqda ixtisaslaşır."
+    },
     "kubra": {
       "position": "Viola və Alto Müəllimi",
       "description": "Viola və alto üzrə musiqiçi və müəllim, şagirdlərə Siniti Suzuki metodu vasitəsilə musiqi istedadını aşkar etməyə kömək edir və onları klassik musiqi və ansambl ifası ilə maraqlandırır."
@@ -343,9 +354,9 @@
       "position": "Vokal Müəllimi",
       "description": "15 illik tədris təcrübəsi olan klassik cəhətdən təlim keçmiş soprano. Vokal texnikası, nəfəs nəzarəti və ifaya hazırlıq ixtisaslaşıb."
     },
-    "emin": {
-      "position": "Gitara Müəllimi",
-      "description": "Beynəlxalq performans təcrübəsi olan peşəkar gitaraçı. Klassik, flamenko və müasir gitara üslubları üzrə mütəxəssis."
+    "vagif": {
+      "position": "Gitarə və Musiqi Prodakşn Müəllimi",
+      "description": "10 ildən çox səhnə təcrübəsi olan peşəkar musiqiçi və multi-instrumentalist, gitarə, vokal və musiqi istehsalı ixtisaslaşır. Tələbələrə səhnədə və studiyada uğur qazanmaq üçün texniki bacarıqlar və sənaye biliklərini praktik və yaradıcı yanaşma vasitəsilə inkişaf etdirməyə kömək edir."
     },
     "nigar": {
       "position": "Piano Təlimçisi",
@@ -383,7 +394,7 @@
     "position": "Zərb Alətləri Müəllimi",
     "hero": {
       "title": "Zərb Alətləri Müəllimi: Arif İmanov",
-      "genres": "Rok, Caz, Funk",
+      "genres": "Rok, Pop, Caz, Funk",
       "experience": "3 ildən çox təcrübə",
       "achievement": "Eurovision 2025 İştirakçısı",
       "button": "Dərsə Yazıl"
@@ -496,6 +507,239 @@
         ]
       },
       "button": "Sınaq Dərsi"
+    }
+  },
+  "gulshen": {
+    "hero": {
+      "title": "Fortepiano Müəllimi: Gülşən Mehtiyeva",
+      "genres": "Klassik Musiqi, Fortepiano Duetləri",
+      "experience": "20 ildən çox tədris və konsertmeysterlik təcrübəsi",
+      "achievement": "Bakı Musiqi Akademiyasının məzunu",
+      "button": "Dərsə Yazıl"
+    },
+    "about": {
+      "title": "Gülşən haqqında",
+      "text": "Gülşən Mehtiyeva iyirmi ildən çox tədris və konsertmeysterlik təcrübəsi olan konsert pianoçusudur. Klassik repertuardan əsərlər təqdim edən 'Elegia Piano' fortepiano duetinin təşkilatçısıdır. Hal-hazırda Mikpro rəqəmsal platforması ilə əməkdaşlıq edərək, onlayn məkanda ifaçılıq fəaliyyətini aktiv şəkildə inkişaf etdirir. Gülşən Mehtiyeva ifasında klassik əsərlərin yazıları bütün aparıcı musiqi internet resurslarında mövcuddur."
+    },
+    "philosophy": {
+      "title": "Pedagoji Fəlsəfə",
+      "text": "\"Mənim pedagoji praktikam inamımdan qaynaqlanır ki, musiqi öyrənmək təkcə alətin mənimsənilməsi yolu deyil, həm də şəxsiyyətin inkişafı yoludur. Fortepiano intizam, diqqət və səbir tərbiyə edir, eyni zamanda təxəyyül və daxili azadlıq üçün məkan açır.\""
+    },
+    "specializations": {
+      "title": "İxtisaslaşma",
+      "items": [
+        "Not oxuma və vərəq oxuma təlimi",
+        "Klassik fortepiano repertuarının konsert ifası",
+        "Şagirdlərin müsabiqələrə, konsertlərə və ictimai çıxışlara hazırlanması",
+        "Fortepiano duetlərinin və ansambllarının təşkili və iştirakı",
+        "Təsəvvür və bədii musiqi qavrayışının inkişafı",
+        "Texniki bacarıqların formalaşdırılması və fərdiliyin açılması"
+      ]
+    },
+    "experience": {
+      "title": "Təhsil və İxtisas",
+      "items": [
+        "Üzeyir Hacıbəyov adına Bakı Musiqi Akademiyasının nəzdində Məktəb-Studiya",
+        "Üzeyir Hacıbəyli adına Bakı Musiqi Akademiyası",
+        "20 ildən çox pedagoji təcrübə",
+        "Konsertmeysterlik fəaliyyəti",
+        "'Elegia Piano' fortepiano duetinin təşkilatçısı"
+      ]
+    },
+    "lessons": {
+      "title": "Dərs Məlumatı",
+      "style": {
+        "title": "Tədris Üslubu",
+        "items": [
+          "Təsəvvür və bədii musiqi qavrayışının inkişafı",
+          "Texniki bacarıqların formalaşdırılması",
+          "Hər bir şagirdin fərdiliyinin açılması",
+          "İctimai çıxışlara hazırlıq"
+        ]
+      },
+      "availability": {
+        "title": "Mövcudluq",
+        "items": [
+          "Hər bir şagirdə fərdi yanaşma",
+          "Müsabiqə və konsertlərə hazırlıq"
+        ]
+      },
+      "button": "Sınaq Dərsi"
+    }
+  },
+  "vagif": {
+    "hero": {
+      "title": "Gitara və Musiqi Prodakşını Müəllimi: Vaqif Hacıyev",
+      "genres": "Pop, R&B, Funk, Hip-Hop, Neo Soul",
+      "experience": "3 ildən artıq tədris təcrübəsi",
+      "achievement": "10 ildən çox səhnə təcrübəsi",
+      "button": "Dərsə yazıl"
+    },
+    "about": {
+      "title": "Vaqif haqqında",
+      "text": "Vaqif 10 ildən artıq səhnə təcrübəsinə malik peşəkar musiqiçi, multiinstrumentalist və müəllimdir. O, Azərbaycan və Türkiyənin böyük səhnələrində çıxış etmiş, tanınmış sənətçilərlə əməkdaşlıq etmişdir. Peşəkar vokalist kimi Vaqif öz mahnılarını və orijinal kompozisiyalarını musiqi platformalarında yayımlamış, təkcə ifaçı deyil, həm də yaradıcı sənətkar kimi tanınmışdır. Canlı çıxış təcrübəsi ilə yanaşı, o, studiya işlərində də böyük təcrübəyə malikdir — aranjiman, saundtrek və iri layihələrin prodakşını ilə məşğul olur. Dərslərində Vaqif həm texniki biliklərini, həm də musiqi sənayesinə dair real təcrübəsini bölüşür, tələbələrinin çoxşaxəli və özünəinamlı musiqiçilər kimi inkişaf etməsinə kömək edir."
+    },
+    "philosophy": {
+      "title": "Tədris Fəlsəfəsi",
+      "text": "\"Məqsədim tələbələri güvənlə yaratmağa və çıxış etməyə ruhlandırmaq, eyni zamanda möhkəm texniki baza formalaşdırmaqdır. Mən inanıram ki, musiqi təhsili həm praktik, həm də yaradıcı olmalıdır — texnikanı real səhnə və studiya təcrübəsi ilə birləşdirməlidir. İlk dərsdən etibarən tələbələr sevdikləri musiqini öyrənəcək və səhnədə və studiyada uğur qazanmaq üçün lazım olan bacarıqları inkişaf etdirəcəklər.\""
+    },
+    "specializations": {
+      "title": "İxtisas Sahələri",
+      "items": [
+        "Gitara texnikası və ifası",
+        "Peşəkar vokal ifası və interpretasiyası",
+        "Böyük layihələr üçün musiqi aranjimanı",
+        "Canlı ifa bacarıqları",
+        "Studiyada yazı, miks və masterinq",
+        "Mahnı yazımı və kompozisiya"
+      ]
+    },
+    "experience": {
+      "title": "Təcrübə və Nailiyyətlər",
+      "items": [
+        "Azərbaycan və Türkiyədə 10 ildən artıq səhnə təcrübəsi",
+        "Böyük səhnələrdə və canlı tədbirlərdə ifalar",
+        "Orijinal mahnı və kompozisiyaların musiqi platformalarında yayımlanması",
+        "Tanınmış sənətçilərlə əməkdaşlıq",
+        "Böyük layihələr üçün aranjiman və prodakşin təcrübəsi",
+        "Bakının ilk müasir musiqi məktəbində müəllim",
+        "Peşəkar səsyazma studiyasının qurucusu"
+      ]
+    },
+    "lessons": {
+      "title": "Dərslər Haqqında",
+      "style": {
+        "title": "Tədris Üslubu",
+        "items": [
+          "Həvəsə əsaslanan, tələbəyə yönəlmiş tədris",
+          "Yaradıcı düşüncə və özünüifadəyə önəm verilir",
+          "Səhnə və studiya işi barədə peşəkar biliklər",
+          "Gitara və musiqi prodakşını üzrə fərdi dərslər"
+        ]
+      },
+      "availability": {
+        "title": "Mövcudluq",
+        "items": [
+          "Dərslər həm onlayn, həm də oflayn keçirilir",
+          "Hər tələbəyə fərdi yanaşma",
+          "Səhnə və studiya işinə hazırlıq",
+          "Müasir musiqi sənayesi üçün bacarıqların inkişafı"
+        ]
+      },
+      "button": "Sınaq dərsi"
+    }
+  },
+  "spring_concert": {
+    "hero": {
+      "subtitle": "Concert",
+      "title": "Spring Piano Evening",
+      "date": "May 15, 2023, 6:00 PM",
+      "location": "Main Hall, Music St., 24",
+      "ticket": "Free",
+      "button": "Get Ticket"
+    },
+    "about": {
+      "title": "Event Description",
+      "text": "Join us for an enchanting evening of piano music performed by the talented students of Elena Petrova. This concert showcases the progress and achievements of our piano students, ranging from beginners to advanced performers. The program includes classical masterpieces, contemporary compositions, and student originals."
+    },
+    "highlights": {
+      "title": "Highlights",
+      "items": [
+        "Performances by students of all ages and skill levels",
+        "Special guest performance by Elena Petrova",
+        "Reception with light refreshments after the concert",
+        "Opportunity to meet the performers"
+      ]
+    },
+    "information": {
+      "title": "Important Information",
+      "items": [
+        "Doors open 30 minutes before the performance",
+        "Recommended for ages 12 and up",
+        "Wheelchair accessible venue"
+      ]
+    },
+    "details": {
+      "title": "Event Details",
+      "date_time": {
+        "title": "Date & Time",
+        "items": [
+          "May 15, 2023",
+          "6:00 PM - 8:30 PM"
+        ]
+      },
+      "location": {
+        "title": "Location",
+        "items": [
+          "Main Hall",
+          "Music St., 24"
+        ],
+        "button": "View on map"
+      },
+      "tickets": {
+        "title": "Tickets",
+        "items": [
+          "Free admission",
+          "Limited seating available"
+        ]
+      },
+      "button": "Reserve Your Spot"
+    }
+  },
+  "halloween_party": {
+    "hero": {
+      "subtitle": "Tədbir",
+      "title": "HALLOWEEN PARTY",
+      "date": "24 Oktyabr 17:00",
+      "location": "European Azerbaijan School",
+      "ticket": "20 AZN",
+      "button": "Bilet al"
+    },
+    "about": {
+      "title": "Tədbir Haqqında",
+      "text": "Teatr performansları, canlı musiqi və istedadlar, festival atmosferi. Musiqi, Teatr, Halloween. Hamısı bir yerdə."
+    },
+    "highlights": {
+      "title": "Xüsusiyyətlər",
+      "items": [
+        "Teatr performansları",
+        "Canlı musiqi",
+        "İstedad nümayişləri",
+        "Halloween festival atmosferi"
+      ]
+    },
+    "information": {
+      "title": "Vacib Məlumat",
+      "items": [
+        "Festival dress code xoş qarşılanır",
+        "Məhdud sayda bilet",
+        "Bütün yaşlar üçün tədbir"
+      ]
+    },
+    "details": {
+      "title": "Tədbir Təfərrüatları",
+      "date_time": {
+        "title": "Tarix və Vaxt",
+        "items": [
+          "24 Oktyabr",
+          "17:00 - 21:00"
+        ]
+      },
+      "location": {
+        "title": "Məkan",
+        "items": [
+          "European Azerbaijan School"
+        ],
+        "button": "Xəritədə bax"
+      },
+      "tickets": {
+        "title": "Biletlər",
+        "items": [
+          "Qiymət: 20 AZN",
+          "Əvvəlcədən qeydiyyat"
+        ]
+      },
+      "button": "Yerinizi Ayırın"
     }
   }
 }

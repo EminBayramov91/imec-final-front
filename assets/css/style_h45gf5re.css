@@ -1409,11 +1409,16 @@ button {
 }
 
 .hero-events {
-    background: linear-gradient(#0009, #0009), url("../images/concert1.jpg");
+    background-image: url("../images/concert1.jpg");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
     padding: 100px 0
+}
+
+.hero-halloween {
+    background-image: url("../images/halloween.jpg");
+    background-position: 50% 25%;
 }
 
 .hero-piano-lesson {
@@ -1450,6 +1455,21 @@ button {
     background-position: 50% 30%;
     background-repeat: no-repeat
 }
+
+.hero-gulshen-teacher {
+    background: linear-gradient(#0009, #0009), url(../images/gulshen.jpg);
+    background-size: cover;
+    background-position: 50% 46%;
+    background-repeat: no-repeat
+}
+
+.hero-vagif-teacher {
+    background: linear-gradient(#0009, #0009), url(../images/vagif-teacher.JPG);
+    background-size: cover;
+    background-position: 50% 32%;
+    background-repeat: no-repeat
+}
+
 .hero-vocal-teacher {
     background: linear-gradient(#0009, #0009), url(../images/Leyla.jpg);
     background-size: cover;
