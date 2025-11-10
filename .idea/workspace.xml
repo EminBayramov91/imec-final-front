@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="c5d35c0f-cfae-4669-8758-51905c998cc9" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/teachers/fidan/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/teachers/leyla/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/teachers/metanet/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/teachers/nigar/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/teachers/samira/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/teachers/sugra/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/about/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/about/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/css/style_erg456f2gr4.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/images/Leyla.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/assets/images/Leyla.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/translations/az.json" beforeDir="false" afterPath="$PROJECT_DIR$/assets/translations/az.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/translations/en.json" beforeDir="false" afterPath="$PROJECT_DIR$/assets/translations/en.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/translations/ru.json" beforeDir="false" afterPath="$PROJECT_DIR$/assets/translations/ru.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/bands/imec-band/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/bands/imec-band/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/bands/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/bands/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/bands/inedx1.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/concerts/event/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/concerts/event/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/concerts/halloween/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/concerts/halloween/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/concerts/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/concerts/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/contacts/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/contacts/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lessons/guitar/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/lessons/guitar/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lessons/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/lessons/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lessons/piano/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/lessons/piano/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lessons/singing/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/lessons/singing/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/teachers/arif/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/teachers/arif/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/teachers/guitar/index.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/teachers/gulshen/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/teachers/gulshen/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/teachers/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/teachers/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/teachers/kubra/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/teachers/kubra/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/teachers/piano/index.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/teachers/singing/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/teachers/singing/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/teachers/vagif/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/teachers/vagif/index.html" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 6
+}</component>
+  <component name="ProjectId" id="33QdJs3QKaKP9d8pLArnxmWnxax" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;last_opened_file_path&quot;: &quot;E:/IMEC-front/concerts/halloween&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="E:\IMEC-front\concerts\halloween" />
+      <recent name="E:\IMEC-front\assets\images" />
+      <recent name="E:\IMEC-front\teachers\vagif" />
+      <recent name="E:\IMEC-front\teachers\gulshen" />
+      <recent name="E:\IMEC-front\teachers\kubra" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="E:\IMEC-front\assets\images" />
+      <recent name="E:\IMEC-front\teachers\arif" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-1d06a55b98c1-0b3e54e931b4-JavaScript-WS-241.18034.50" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="c5d35c0f-cfae-4669-8758-51905c998cc9" name="Changes" comment="" />
+      <created>1759253160285</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1759253160285</updated>
+      <workItem from="1759253161385" duration="902000" />
+      <workItem from="1759257764172" duration="9911000" />
+      <workItem from="1760017790842" duration="9117000" />
+      <workItem from="1760108164581" duration="3391000" />
+      <workItem from="1760341134222" duration="1926000" />
+      <workItem from="1760344671932" duration="1772000" />
+      <workItem from="1760622730425" duration="1852000" />
+      <workItem from="1762441016468" duration="7686000" />
+      <workItem from="1762498078948" duration="11140000" />
+      <workItem from="1762699465120" duration="1396000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>

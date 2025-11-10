@@ -778,7 +778,6 @@ button {
 }
 
 .modal-text {
-    text-align: center;
     font-size: 18px;
     font-weight: 500;
     line-height: 22px;
@@ -895,7 +894,7 @@ button {
     box-shadow: 1px 1px 5px #d1d1d1bf;
     -webkit-box-shadow: 1px 1px 5px 0px rgba(209, 209, 209, .75);
     -moz-box-shadow: 1px 1px 5px 0px rgba(209, 209, 209, .75);
-    transition: transform .3s ease
+    transition: transform .3s ease;
 }
 
 .our-lessons-card:hover,
@@ -916,6 +915,14 @@ button {
     width: 100%;
     height: 100%;
     object-fit: cover
+}
+
+.our-teachers-card-metanet img {
+    object-position: 0 20%;
+}
+
+.our-teachers-card-samira img {
+    object-position: 0 15%;
 }
 
 .our-teachers-card-top {
@@ -963,7 +970,7 @@ button {
 
 .our-concerts-card-bottom p {
     font-size: 14px;
-    line-height: 20px
+    line-height: 20px;
 }
 
 .our-lessons-card-teacher,
@@ -1471,25 +1478,39 @@ button {
     background-repeat: no-repeat
 }
 
-.hero-vocal-teacher {
+.hero-nigar-teacher {
+    background: linear-gradient(#0009, #0009), url(../images/nigar-bg.JPG);
+    background-size: cover;
+    background-position: 50% 42%;
+    background-repeat: no-repeat
+}
+
+.hero-leyla-teacher {
     background: linear-gradient(#0009, #0009), url(../images/Leyla.jpg);
     background-size: cover;
-    background-position: 50% 45%;
+    background-position: 50% 30%;
     background-repeat: no-repeat
 }
 
-.hero-guitar-teacher {
-    background: linear-gradient(#0009, #0009), url(../images/Emin.jpg);
+.hero-samira-teacher {
+    background: linear-gradient(#0009, #0009), url(../images/samira-bg.jpg);
     background-size: cover;
-    background-position: 50% 50%;
+    background-position: 50% 36%;
     background-repeat: no-repeat
+
 }
 
-.hero-piano-teacher {
-    background: linear-gradient(#0009, #0009), url(../images/Nigar.jpg);
-    background-size: cover;
-    background-position: 50% 20%;
-    background-repeat: no-repeat
+.hero-sugra-teacher {
+    background: linear-gradient(#0009, #0009), #1D2943;
+
+}
+
+.hero-metanet-teacher {
+    background: linear-gradient(#0009, #0009), #1D2943;
+}
+
+.hero-fidan-teacher {
+    background: linear-gradient(#0009, #0009), #1D2943;
 }
 
 .hero-band {

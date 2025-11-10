@@ -66,21 +66,17 @@
     },
     "teachers": {
       "title": "Müəllimlərimiz",
+      "nigar": {
+        "position": "Skripka və musiqi prodakşını müəllimi",
+        "description": "Klassik və müasir üslubları birləşdirən skripkaçı və prodüser. Yaradıcılıq və özünüifadəyə diqqət yetirir."
+      },
       "arif": {
-        "position": "Drum Instructor",
-        "description": "Session pianist for major artists. Focusing on practical skills and musicality."
+        "position": "Zərb alətləri müəllimi",
+        "description": "3 ildən artıq tədris təcrübəsinə malik peşəkar zərb ifaçısı və IMEC müəllimi. Eurovision 2025 iştirakçısı, qroov, koordinasiya və ritmik yaradıcılığın inkişafına diqqət yetirir."
       },
       "leyla": {
-        "position": "Vokal Müəllimi",
-        "description": "15 illik tədris təcrübəsi olan klassik cəhətdən təlim keçmiş soprano."
-      },
-      "emin": {
-        "position": "Gitara Müəllimi",
-        "description": "Beynəlxalq performans təcrübəsi olan peşəkar gitaraçı."
-      },
-      "nigar": {
-        "position": "Piano Müəllimi",
-        "description": "Əsas sənətçilər üçün sessiya pianoçusu. Praktik bacarıqlara və musiqiliyə diqqət yetirir."
+        "position": "Vokal müəllimi",
+        "description": "8 illik tədris təcrübəsinə malik vokal müəllimi və beynəlxalq müsabiqənin Qran-pri laureatı. Pop və caz üslublarında texnika, ifadəlilik və səhnə inamına diqqət yetirir."
       },
       "cta": "Müəllimlərlə Tanış Olun"
     },
@@ -184,7 +180,8 @@
     "piano": "Piano",
     "drums": "Zərb Alətləri",
     "violin": "Skripka",
-    "other": "Digər",
+    "musicProd": "Musiqi production",
+    "dance": "Rəqs",
     "message": "Mesaj",
     "writeMessage": "Mesaj yazın",
     "sendMessage": "Mesaj Göndər",
@@ -351,17 +348,30 @@
       "description": "3 il təcrübəyə malik çoxşaxəli zərb alətləti müəllimi. Rok, caz və funk janrlarında ixtisaslaşıb, koordinasiya, temp hissi və yaradıcı qruv inkişafına diqqət yetirir."
     },
     "leyla": {
-      "position": "Vokal Müəllimi",
-      "description": "15 illik tədris təcrübəsi olan klassik cəhətdən təlim keçmiş soprano. Vokal texnikası, nəfəs nəzarəti və ifaya hazırlıq ixtisaslaşıb."
+      "position": "Vokal müəllimi",
+      "description": "8 illik tədris təcrübəsinə malik vokal müəllimi və beynəlxalq müsabiqənin Qran-pri mükafatı laureatı. Pop və caz ifasında ixtisaslaşıb, vokal nəzarəti, emosional ifadə və səhnə inamının inkişafına diqqət yetirir, klassik texnikanı müasir yaradıcılıq yanaşması ilə birləşdirir."
     },
     "vagif": {
       "position": "Gitarə və Musiqi Prodakşn Müəllimi",
       "description": "10 ildən çox səhnə təcrübəsi olan peşəkar musiqiçi və multi-instrumentalist, gitarə, vokal və musiqi istehsalı ixtisaslaşır. Tələbələrə səhnədə və studiyada uğur qazanmaq üçün texniki bacarıqlar və sənaye biliklərini praktik və yaradıcı yanaşma vasitəsilə inkişaf etdirməyə kömək edir."
     },
     "nigar": {
-      "position": "Piano Təlimçisi",
-      "description": "Əsas sənətçilər üçün sessiya pianoçusu, 12 illik tədris təcrübəsi. Praktik bacarıqlara, musiqiliyə və texniki əlamətdarlığa diqqət yetirir."
+      "position": "Skripka və musiqi prodakşını müəllimi",
+      "description": "Klassik, neoklassik və elektron üslubları birləşdirən skripkaçı, bəstəkar və musiqi prodüseri. 6 illik tədris təcrübəsinə malikdir və ənənəvi skripka ifasını müasir yaradıcılıq və prodakşınla birləşdirərək tələbələrə həm akustik, həm də rəqəmsal səs vasitəsilə özlərini ifadə etməyə kömək edir."
     },
+    "samira": {
+      "position": "Fortepiano müəllimi",
+      "description": "15 ildən artıq tədris təcrübəsinə malik professional pianoçu və konsertmeyster, 2004-cü il Respublika müsabiqəsinin laureatıdır. Bakı Musiqi Akademiyasının magistr məzunu, klassik repertuar, texnika və musiqi ifadəliliyi üzrə bütün səviyyələrdə tələbələrlə çalışır."
+    },
+    "sugra": {
+      "position": "Fortepiano və musiqi terapiyası müəllimi",
+      "description": "17 illik təcrübəyə malik peşəkar fortepiano müəllimi və sertifikatlı musiqi terapevti. Musiqi təhsilini yaradıcılıq, emosional dərk və psixologiya ilə birləşdirərək tələbələrə həm texnikanı, həm də musiqinin şəfalı və ifadəli gücünü mənimsətməyə kömək edir."
+    },
+    "metanet": {
+      "position": "Fortepiano müəllimi",
+      "description": "30 ildən artıq tədris təcrübəsinə malik fortepiano müəllimi. Həyatını musiqiyə sevgini aşılamağa həsr edib, klassik təhsil, intizam və emosional istilik vasitəsilə tələbələrə həm texniki, həm də musiqi baxımından inkişaf etməyə kömək edir."
+    },
+
     "whyChoose": {
       "title": "Niyə Müəllimlərimizi Seçməlisiniz",
       "qualifications": {
@@ -389,6 +399,118 @@
     "popularClasses": "Populyar Dərslər",
     "contactInfo": "Əlaqə Məlumatı",
     "copyright": "© 2025 Beynəlxalq Musiqi Təhsil Mərkəzi. Bütün hüquqlar qorunur."
+  },
+  "nigar": {
+    "position": "Skripka və musiqi prodakşını müəllimi",
+    "hero": {
+      "title": "Skripka və musiqi prodakşını müəllimi: Nigar Kəngərli",
+      "genres": "Klassik, Neoklassik, Elektron",
+      "experience": "6 illik tədris təcrübəsi",
+      "achievement": "Klassik incəsənəti müasir musiqi prodakşını ilə birləşdirir",
+      "button": "Dərsə yazıl"
+    },
+    "about": {
+      "title": "Nigar haqqında",
+      "text": "Nigar Kəngərli (kengerléa adı ilə də tanınır) — skripkaçı, bəstəkar və musiqi prodüseridir. Onun yaradıcılığı klassik, neoklassik və elektron musiqi üslublarını birləşdirir. 6 illik tədris təcrübəsinə malik olan Nigar musiqi təhsilinə müasir yanaşma təqdim edir — ənənəvi skripka ifasını yaradıcılıq və prodakşın texnikaları ilə birləşdirir. O, tələbələrini musiqini həm sənət, həm də özünüifadə vasitəsi kimi görməyə ruhlandırır və onları sərhədləri aşaraq səsi kəşf etməyə təşviq edir."
+    },
+    "philosophy": {
+      "title": "Tədris fəlsəfəsi",
+      "text": "\"Mənim tədris fəlsəfəm yaradıcılıq, maraq və emosional əlaqə üzərində qurulub. İnanıram ki, hər bir tələbənin özünəməxsus musiqi səsi var və məqsədim onu bu səsi inamla ifadə etməyə yönləndirməkdir — istər skripka, istər prodakşın, istərsə də bəstələmə vasitəsilə.\""
+    },
+    "specializations": {
+      "title": "İxtisas sahələri",
+      "items": [
+        "Klassik və müasir skripka ifası",
+        "Musiqi prodakşını və aranjiman",
+        "Yazı və miksinqin əsasları",
+        "Musiqi nəzəriyyəsi və eşitmə bacarığının inkişafı",
+        "Kompozisiya və yaradıcı improvizasiya"
+      ]
+    },
+    "experience": {
+      "title": "Təcrübə və nailiyyətlər",
+      "items": [
+        "Skripka üzrə peşəkar musiqi təhsili alıb",
+        "İfaçı və bəstəkar (kengerléa adı ilə)",
+        "Elektron və akustik musiqinin birləşməsi üzrə təcrübəli prodüser",
+        "6 illik fərdi və qrup dərsi təcrübəsi"
+      ]
+    },
+    "lessons": {
+      "title": "Dərslər haqqında",
+      "style": {
+        "title": "Tədris üslubu",
+        "items": [
+          "Klassik və müasir texnikaları birləşdirir",
+          "Eksperiment və özünüifadəni təşviq edir",
+          "Alətlə emosional əlaqəyə diqqət yetirir",
+          "Musiqi prodakşını alətlərini tədris prosesinə daxil edir"
+        ]
+      },
+      "availability": {
+        "title": "Mövcudluq",
+        "items": [
+          "Həftə ərzində elastik dərs cədvəli"
+        ]
+      },
+      "button": "Sınaq dərsi"
+    }
+  },
+  "leyla": {
+    "position": "Vokal müəllimi",
+    "hero": {
+      "title": "Vokal müəllimi: Leyla Gərayzadə",
+      "genres": "Pop, Caz",
+      "experience": "8 illik tədris təcrübəsi",
+      "achievement": "Beynəlxalq müsabiqədə Qran-pri mükafatı laureatı",
+      "button": "Dərsə yazıl"
+    },
+    "about": {
+      "title": "Leyla haqqında",
+      "text": "Leyla Gərayzadə 8 illik tədris təcrübəsinə malik musiqiçi, müəllim və bəstəkardır. O, beynəlxalq müsabiqədə Qran-pri mükafatının laureatıdır və peşəkar vokal bacarıqları ilə yaradıcı prodüserlik fəaliyyətini birləşdirməsi ilə tanınır. Leyla orijinal mahnılar bəstələyir və pop və caz elementlərini birləşdirən musiqi layihələri yaradır. Onun dərslərində güclü vokal texnikası və bədii ifadə birləşir, bu da tələbələrə səhnədə özünəinam və fərdilik qazandırır."
+    },
+    "philosophy": {
+      "title": "Tədris fəlsəfəsi",
+      "text": "\"Məqsədim tələbələri yalnız düzgün oxumağa deyil, həm də musiqi vasitəsilə özlərini ifadə etməyə öyrətməkdir. Mən vokal nəzarətini, emosional ifadəni və bədii düşüncəni inkişaf etdirməyə diqqət yetirirəm ki, hər tələbə öz səsini və unikal üslubunu tapsın.\""
+    },
+    "specializations": {
+      "title": "İxtisas sahələri",
+      "items": [
+        "Pop və caz vokal ifası",
+        "Səhnə davranışı və özünəinamın inkişafı",
+        "Nəfəs və vokal texnikaları",
+        "Studiyada yazı və vokal prodakşın",
+        "Musiqi bəstələmə və aranjiman"
+      ]
+    },
+    "experience": {
+      "title": "Təcrübə və nailiyyətlər",
+      "items": [
+        "Bəstəkar və musiqi prodüseri: orijinal mahnıların və layihələrin müəllifi",
+        "8 illik vokal tədrisi təcrübəsi",
+        "Beynəlxalq müsabiqələrdə laureat",
+        "Canlı ifaçı və studiya vokalisti"
+      ]
+    },
+    "lessons": {
+      "title": "Dərslər haqqında",
+      "style": {
+        "title": "Tədris üslubu",
+        "items": [
+          "Hər tələbəyə fərdi yanaşma",
+          "Texnika və emosional ifadəyə diqqət",
+          "İfa və studiya təcrübəsinin birləşdirilməsi",
+          "Dəstəkləyici və motivasiyaedici öyrənmə mühiti"
+        ]
+      },
+      "availability": {
+        "title": "Mövcudluq",
+        "items": [
+          "Hər gün 11:00-dan 19:00-dək"
+        ]
+      },
+      "button": "Sınaq dərsi"
+    }
   },
   "arif": {
     "position": "Zərb Alətləri Müəllimi",
@@ -624,6 +746,237 @@
           "Hər tələbəyə fərdi yanaşma",
           "Səhnə və studiya işinə hazırlıq",
           "Müasir musiqi sənayesi üçün bacarıqların inkişafı"
+        ]
+      },
+      "button": "Sınaq dərsi"
+    }
+  },
+  "samira": {
+    "position": "Fortepiano müəllimi",
+    "hero": {
+      "title": "Fortepiano müəllimi: Səmirə Muxubaliyeva",
+      "genres": "Klassik musiqi (başlanğıc səviyyədən peşəkar repertuara qədər)",
+      "experience": "15 ildən artıq tədris təcrübəsi",
+      "achievement": "Respublika Müsabiqəsinin laureatı (2004) — Sumqayıt",
+      "button": "Dərsə yazıl"
+    },
+    "about": {
+      "title": "Səmirə haqqında",
+      "text": "Səmirə Muxubalyeva 15 ildən artıq tədris təcrübəsinə malik peşəkar pianoçu və konsertmeysterdir. O, Asəf Zeynallı adına Musiqi Kollecini bitirib və hazırda müxtəlif yaş və səviyyələrdə tələbələrə fortepiano dərsləri keçır. 2004-cü ildə Respublika Müsabiqəsinin laureatı kimi Səmirə dərslərində həm akademik bilikləri, həm də səhnə təcrübəsini birləşdirir. O, musiqililik, düzgün texnika və klassik repertuarın dərin anlayışı üzərində işləyir, tələbələrə həm texniki bacarıq, həm də bədii zövq inkişaf etdirməyə kömək edir."
+    },
+    "philosophy": {
+      "title": "Tədris fəlsəfəsi",
+      "text": "\"Uşaqlara fortepiano öyrətməkdə məqsədim musiqiyə sevgi və maraq yaratmaqdır. Mən yaradıcılıq tapşırıqları, intizam və pozitiv enerjiyə əsaslanıram. Tələbələrimə yalnız ifa etməyi deyil, musiqini hiss etməyi, səs vasitəsilə özlərini ifadə etməyi öyrədirəm.\""
+    },
+    "specializations": {
+      "title": "İxtisas sahələri",
+      "items": [
+        "Uşaqlar və yeni başlayanlar üçün fortepiano dərsləri",
+        "Musiqi nəzəriyyəsi və solfecio hazırlığı",
+        "Akkompanement və ansambl ifası",
+        "Klassik fortepiano repertuarı (başlanğıcdan peşəkara qədər)",
+        "Səhnəyə hazırlıq və özünəinamın inkişafı"
+      ]
+    },
+    "experience": {
+      "title": "Təcrübə və nailiyyətlər",
+      "items": [
+        "Asəf Zeynallı adına Musiqi Kollecinin məzunu",
+        "Fortepiano müəllimi və konsertmeyster — Musiqi Kolleci",
+        "IMEC-də fortepiano müəllimi",
+        "Respublika Müsabiqəsinin laureatı (2004, Sumqayıt)"
+      ]
+    },
+    "lessons": {
+      "title": "Dərslər haqqında",
+      "style": {
+        "title": "Tədris üslubu",
+        "items": [
+          "Dərs müddəti: 45–60 dəqiqə, yaş qruplarına uyğunlaşdırılmış",
+          "Yaradıcı düşüncə və musiqi ifadəsini təşviq edir",
+          "Texnika və nəzəri baza üzərində güclü fokus",
+          "Dostyana və strukturlaşdırılmış öyrənmə mühiti"
+        ]
+      },
+      "availability": {
+        "title": "Mövcudluq",
+        "items": [
+          "Bazar ertəsi: 11:00–19:00",
+          "Çərşənbə axşamı: 11:00–19:00",
+          "Cümə axşamı: 11:00–19:00",
+          "Cümə: 11:00–19:00"
+        ]
+      },
+      "button": "Sınaq dərsi"
+    }
+  },
+  "sugra": {
+    "position": "Fortepiano və musiqi terapiyası müəllimi",
+    "hero": {
+      "title": "Fortepiano və musiqi terapiyası müəllimi: Suğra Nəhmədova",
+      "genres": "Klassik, Rok, Pop",
+      "experience": "17 illik tədris təcrübəsi",
+      "achievement": "Yaradıcılıq və empatiya vasitəsilə musiqi təhsilinə əhəmiyyətli töhfə",
+      "button": "Dərsə yazıl"
+    },
+    "about": {
+      "title": "Suğra haqqında",
+      "text": "Suğra Nəhmədova 17 ildən artıq təcrübəyə malik peşəkar fortepiano müəllimi və musiqi terapevtidir. Onun yanaşması musiqi təhsilini emosional dərk və yaradıcılıqla birləşdirir. O, tələbələrə yalnız fortepiano texnikasını deyil, həm də musiqinin şəfalı və psixoloji gücünü anlamağa kömək edir. Suğranın dərsləri nəzakət və intizamı birləşdirərək hər bir tələbənin həm musiqi, həm də şəxsi inkişafını dəstəkləyən motivasiyaedici mühit yaradır."
+    },
+    "philosophy": {
+      "title": "Tədris fəlsəfəsi",
+      "text": "\"Mən inanıram ki, musiqi öyrətmək sadəcə notlardan və klavişlərdən ibarət deyil — bu, emosional bağ, balans və ifadədir. Məqsədim hər bir tələbəni səs vasitəsilə özünü dərk etməyə yönəltmək, musiqini hiss və anlayış arasında körpü kimi istifadə etməkdir.\""
+    },
+    "specializations": {
+      "title": "İxtisas sahələri",
+      "items": [
+        "Uşaqlar və böyüklər üçün fortepiano dərsləri",
+        "Musiqi terapiyası və səs vasitəsilə emosional inkişaf",
+        "İmprovizasiya və yaradıcılıq ifadəsi",
+        "Musiqi nəzəriyyəsi və eşitmə bacarığının inkişafı",
+        "Səhnə inamı və çıxışa hazırlıq"
+      ]
+    },
+    "experience": {
+      "title": "Təcrübə və nailiyyətlər",
+      "items": [
+        "17 illik fortepiano pedaqogik təcrübəsi",
+        "Sertifikatlı musiqi terapevti",
+        "Fərdi və qrup dərsləri üzrə təcrübə",
+        "Psixologiya və musiqi təhsilinin birləşdirilməsinə fokuslanma"
+      ]
+    },
+    "lessons": {
+      "title": "Dərslər haqqında",
+      "style": {
+        "title": "Tədris üslubu",
+        "items": [
+          "Tələbənin məqsəd və emosional vəziyyətinə əsaslanan fərdi dərslər",
+          "Ciddilik və dəstəyin balansı",
+          "Musiqi terapiyası texnikalarının tətbiqi",
+          "Əyləncəli, ruhlandırıcı və motivasiyaedici dərslər"
+        ]
+      },
+      "availability": {
+        "title": "Mövcudluq",
+        "items": [
+          "Elastik cədvəl — dərslər razılaşma ilə təyin olunur"
+        ]
+      },
+      "button": "Sınaq dərsi"
+    }
+  },
+  "metanet": {
+    "position": "Fortepiano müəllimi",
+    "hero": {
+      "title": "Fortepiano müəllimi: Mətanət Azmanlı",
+      "genres": "Klassik musiqi",
+      "experience": "30 ildən artıq tədris təcrübəsi",
+      "achievement": "Həyatını musiqi sevgisinin yayılmasına həsr edib",
+      "button": "Dərsə yazıl"
+    },
+    "about": {
+      "title": "Mətanət haqqında",
+      "text": "Mətanət Azmanlı 30 ildən artıq tədris təcrübəsinə malik peşəkar fortepiano müəllimidir. O, 1970-ci ildə Bakıda anadan olub və 1993-cü ildən etibarən peşəkar musiqi təhsili sahəsində fəaliyyət göstərir. Musiqiyə olan ömürlük bağlılığı bir çox tələbələrə bu sənəti sevdirmişdir. Mətanətin dərsləri klassik nizam-intizamı və emosional istiliyi birləşdirərək tələbələrə həm texniki bacarıq, həm də fortepiano sənətinə dərin qiymət hissi aşılamağa kömək edir."
+    },
+    "philosophy": {
+      "title": "Tədris fəlsəfəsi",
+      "text": "\"Hər bir insan musiqi alətini öyrənə bilər — bunun üçün sadəcə səbir, maraq və düzgün rəhbərlik lazımdır. Məqsədim hər bir tələbədə musiqiyə sevgi oyatmaq və onun ruhunu fortepiano vasitəsilə ifadə etməsinə kömək etməkdir.\""
+    },
+    "specializations": {
+      "title": "İxtisas sahələri",
+      "items": [
+        "Klassik fortepiano texnikası",
+        "Musiqi nəzəriyyəsi və solfecio",
+        "Notdan oxuma və eşitmə bacarığının inkişafı",
+        "Səhnəyə hazırlıq və özünəinamın formalaşdırılması",
+        "Musiqi ifadəliliyi və frazalaşma bacarığının inkişafı"
+      ]
+    },
+    "experience": {
+      "title": "Təcrübə və nailiyyətlər",
+      "items": [
+        "Azərbaycanın peşəkar musiqi təhsil müəssisələrini bitirib",
+        "30 ildən artıq pedaqoji təcrübə",
+        "1993-cü ildən musiqi təhsili sahəsində aktiv fəaliyyət",
+        "Klassik fortepiano və musiqi nəzəriyyəsi üzrə ixtisaslaşmış mütəxəssis"
+      ]
+    },
+    "lessons": {
+      "title": "Dərslər haqqında",
+      "style": {
+        "title": "Tədris üslubu",
+        "items": [
+          "Ənənəvi klassik fortepiano metodikası",
+          "Hər bir tələbəyə səbirli və fərdi yanaşma",
+          "Möhkəm texniki bazaya diqqət",
+          "Emosional və ifadəli ifanın təşviqi"
+        ]
+      },
+      "availability": {
+        "title": "Mövcudluq",
+        "items": [
+          "Bazar ertəsi: günorta saatları",
+          "Çərşənbə axşamı: günorta saatları",
+          "Cümə axşamı: günorta saatları",
+          "Cümə: günorta saatları",
+          "Şənbə: günortadan sonra"
+        ]
+      },
+      "button": "Sınaq dərsi"
+    }
+  },
+  "fidan": {
+    "position": "Fortepiano müəllimi",
+    "hero": {
+      "title": "Fortepiano müəllimi: Fidan Niftəliyeva",
+      "genres": "Klassik, Müasir musiqi",
+      "experience": "6 illik tədris təcrübəsi",
+      "achievement": "Milli və beynəlxalq tədbirlərdə solo piano ifaçısı kimi çıxış edib",
+      "button": "Dərsə yazıl"
+    },
+    "about": {
+      "title": "Fidan haqqında",
+      "text": "Fidan Niftəliyeva 6 illik tədris təcrübəsinə malik pianoçu və müəllimdir. O, həm ölkə daxilində, həm də beynəlxalq tədbirlərdə solo ifaçı kimi çıxış etmiş və ifasının ifadəliliyi və musiqiyə dərin yanaşması ilə tanınıb. Azərbaycan Dövlət İncəsənət Universitetinin məzunu olan Fidan dərslərində akademik bilikləri və bədii yanaşmanı birləşdirərək tələbələrə fortepianonun gözəlliyini intizam və yaradıcılıq vasitəsilə kəşf etməyə ilham verir."
+    },
+    "philosophy": {
+      "title": "Tədris fəlsəfəsi",
+      "text": "\"Mənim fəlsəfəm budur ki, hər bir tələbənin özünəməxsus musiqi səsi var. Məqsədim onları bu səsi tapmağa və inkişaf etdirməyə yönəltməkdir — davamlı məşq, diqqətli dinləmə və musiqi ilə emosional bağ vasitəsilə. Texnika və yaradıcılıq bir-birini tamamlayır — mən hər ikisinə eyni dərəcədə önəm verirəm.\""
+    },
+    "specializations": {
+      "title": "İxtisas sahələri",
+      "items": [
+        "Klassik fortepiano ifası",
+        "Notdan oxuma və eşitmə bacarıqlarının inkişafı",
+        "Musiqi nəzəriyyəsi və interpretasiya",
+        "Səhnəyə hazırlıq və özünəinamın formalaşdırılması",
+        "Bütün səviyyələr üçün repertuarın inkişafı"
+      ]
+    },
+    "experience": {
+      "title": "Təcrübə və nailiyyətlər",
+      "items": [
+        "Azərbaycan Dövlət İncəsənət Universitetinin məzunu",
+        "Milli və beynəlxalq tədbirlərdə solo piano ifaçısı kimi çıxış edib",
+        "6 illik fərdi fortepiano tədrisi təcrübəsi",
+        "Klassik və müasir musiqi üslublarında güclü baza"
+      ]
+    },
+    "lessons": {
+      "title": "Dərslər haqqında",
+      "style": {
+        "title": "Tədris üslubu",
+        "items": [
+          "Texnika və ifadəyə yönəlmiş fərdi dərslər",
+          "İntizam və yaradıcılığı təşviq edir",
+          "Fərqli yaş və səviyyələr üçün fərdi yanaşma",
+          "Emosional və texniki balansın inkişafına diqqət yetirir"
+        ]
+      },
+      "availability": {
+        "title": "Mövcudluq",
+        "items": [
+          "Həftə içi və həftə sonu razılaşma əsasında dərslər"
         ]
       },
       "button": "Sınaq dərsi"

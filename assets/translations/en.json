@@ -66,21 +66,17 @@
     },
     "teachers": {
       "title": "Our Teachers",
+      "nigar": {
+        "position": "Violin and Music Production Teacher",
+        "description": "Violinist and producer blending classical and modern styles. Focused on creativity and self-expression."
+      },
       "arif": {
-        "position": "Drum Instructor",
-        "description": "Session pianist for major artists. Focusing on practical skills and musicality."
+        "position": "Drum Teacher",
+        "description": "Professional drummer and IMEC instructor with over 3 years of teaching experience. Eurovision 2025 performer, focusing on groove, coordination, and creative rhythm development."
       },
       "leyla": {
-        "position": "Vocal Coach",
-        "description": "Classically trained soprano with 15 years of teaching experience."
-      },
-      "emin": {
-        "position": "Guitar Instructor",
-        "description": "Professional guitarist with international performance experience."
-      },
-      "nigar": {
-        "position": "Piano Instructor",
-        "description": "Session pianist for major artists. Focusing on practical skills and musicality."
+        "position": "Vocal Teacher",
+        "description": "Vocal coach with 8 years of teaching experience and Grand Prix laureate. Focused on vocal technique, expression, and stage confidence in pop and jazz styles."
       },
       "cta": "Meet All Teachers"
     },
@@ -183,7 +179,8 @@
     "piano": "Piano",
     "drums": "Drums",
     "violin": "Violin",
-    "other": "Other",
+    "musicProd": "Music production",
+    "dance": "Dance",
     "message": "Message",
     "writeMessage": "Write a message",
     "sendMessage": "Send Message",
@@ -354,16 +351,29 @@
     },
     "leyla": {
       "position": "Vocal Teacher",
-      "description": "Classically trained soprano with 15 years of teaching experience. Specializes in vocal technique, breathing control, and performance preparation."
+      "description": "Experienced vocal coach with 8 years of teaching experience and laureate of the Grand Prix Award at an international competition. Specializes in pop and jazz performance, focusing on vocal control, emotional expression, and stage confidence while blending classical technique with creative production approaches."
     },
     "vagif": {
       "position": "Guitar and Music Production Teacher",
       "description": "Professional musician and multi-instrumentalist with over 10 years of stage experience, specializing in guitar, vocals, and music production. Helps students develop technical skills and industry knowledge for success on stage and in the studio through practical and creative approach."
     },
     "nigar": {
-      "position": "Piano Instructor",
-      "description": "Session pianist for major artists with 12 years of teaching experience. Focuses on practical skills, musicality, and technical excellence."
+      "position": "Violin and Music Production Teacher",
+      "description": "Violinist, composer, and music producer blending classical, neoclassical, and electronic styles. With 6 years of teaching experience, she connects traditional violin performance with modern creativity and production, helping students express themselves through both acoustic and digital sound."
     },
+    "samira": {
+      "position": "Piano Teacher",
+      "description": "Professional pianist and accompanist with over 15 years of teaching experience and laureate of the Republican Competition (2004). Master’s degree graduate from the Baku Music Academy, specializing in classical repertoire, technique, and musical expressiveness for students of all levels."
+    },
+    "sugra": {
+      "position": "Piano and Music Therapy Teacher",
+      "description": "Professional piano teacher and certified music therapist with 17 years of experience. Combines musical education with creativity, emotional awareness, and psychology, helping students master piano technique while understanding the healing and expressive power of music."
+    },
+    "metanet": {
+      "position": "Piano Teacher",
+      "description": "Highly experienced piano teacher with over 30 years of teaching experience. Dedicated her life to inspiring love for music through classical education, discipline, and emotional warmth, helping students develop both strong technique and true musicality."
+    },
+
     "whyChoose": {
       "title": "Why Choose Our Teachers",
       "qualifications": {
@@ -391,6 +401,118 @@
     "popularClasses": "Popular Classes",
     "contactInfo": "Contact Info",
     "copyright": "© 2025 International Music Education Center. All rights reserved."
+  },
+  "nigar": {
+    "position": "Violin and Music Production Teacher",
+    "hero": {
+      "title": "Violin and Music Production Teacher: Nigar Kengerli",
+      "genres": "Classical, Neoclassical, Electronic",
+      "experience": "6 Years Teaching Experience",
+      "achievement": "Bridging classical artistry with modern music production",
+      "button": "Book a Lesson"
+    },
+    "about": {
+      "title": "About Nigar",
+      "text": "Nigar Kengerli (also known as kengerléa) is a violinist, composer, and music producer whose work blends classical, neoclassical, and electronic elements. With 6 years of teaching experience, she offers a modern approach to music education that connects traditional violin performance with creativity and production techniques. Nigar is passionate about inspiring her students to see music as both an art and a form of self-expression, encouraging them to explore sound beyond boundaries."
+    },
+    "philosophy": {
+      "title": "Teaching Philosophy",
+      "text": "\"My teaching philosophy is centered on creativity, curiosity, and emotional connection. I believe that every student has a unique musical voice, and my goal is to guide them toward expressing it confidently — whether through the violin, production, or composition.\""
+    },
+    "specializations": {
+      "title": "Specializations",
+      "items": [
+        "Classical and contemporary violin performance",
+        "Music production and arrangement",
+        "Recording and mixing fundamentals",
+        "Music theory and ear training",
+        "Composition and creative improvisation"
+      ]
+    },
+    "experience": {
+      "title": "Experience & Credentials",
+      "items": [
+        "Graduate of professional violin education",
+        "Performer and composer (as kengerléa)",
+        "Music producer experienced in electronic and acoustic fusion",
+        "6 years of private and group teaching experience"
+      ]
+    },
+    "lessons": {
+      "title": "Lesson Information",
+      "style": {
+        "title": "Teaching Style",
+        "items": [
+          "Combines classical and modern techniques",
+          "Encourages experimentation and self-expression",
+          "Focus on emotional connection with the instrument",
+          "Integrates music production tools into violin education"
+        ]
+      },
+      "availability": {
+        "title": "Availability",
+        "items": [
+          "Flexible lesson times throughout the week"
+        ]
+      },
+      "button": "Trial Lesson"
+    }
+  },
+  "leyla": {
+    "position": "Vocal Teacher",
+    "hero": {
+      "title": "Vocal Teacher: Leyla Gerayzade",
+      "genres": "Pop, Jazz",
+      "experience": "8 Years Teaching Experience",
+      "achievement": "Laureate of the Grand Prix Award at an International Competition",
+      "button": "Book a Lesson"
+    },
+    "about": {
+      "title": "About Leyla",
+      "text": "Leyla Gerayzade is a musician, teacher, and composer with 8 years of teaching experience. She is a laureate of the Grand Prix Award at an international competition and is known for her unique combination of professional vocal skills and creative production work. Leyla has composed original songs and produced musical projects that blend pop and jazz influences. Her lessons combine strong vocal technique with artistic expression, helping students develop confidence and individuality in performance."
+    },
+    "philosophy": {
+      "title": "Teaching Philosophy",
+      "text": "\"My goal is not just to teach students to sing accurately but to help them express themselves through music. I focus on developing vocal control, emotional delivery, and artistic awareness, so each student can discover their own voice and unique sound.\""
+    },
+    "specializations": {
+      "title": "Specializations",
+      "items": [
+        "Pop and Jazz Vocal Performance",
+        "Stage Presence and Confidence Building",
+        "Breathing and Vocal Techniques",
+        "Studio Recording and Vocal Production",
+        "Music Composition and Arrangement"
+      ]
+    },
+    "experience": {
+      "title": "Experience & Credentials",
+      "items": [
+        "Composer & Music Producer: Author of original songs and projects",
+        "8 Years of Vocal Teaching Experience",
+        "Laureate of International Competitions",
+        "Live Performer and Studio Vocalist"
+      ]
+    },
+    "lessons": {
+      "title": "Lesson Information",
+      "style": {
+        "title": "Teaching Style",
+        "items": [
+          "Individualized approach for each student",
+          "Focus on technique and emotional connection",
+          "Integration of performance and recording practice",
+          "Supportive and inspiring learning environment"
+        ]
+      },
+      "availability": {
+        "title": "Availability",
+        "items": [
+          "Daily from 11:00 to 19:00"
+        ]
+      },
+      "button": "Trial Lesson"
+    }
   },
   "arif": {
     "position": "Drum Teacher",
@@ -626,6 +748,237 @@
           "Individual approach to each student",
           "Preparation for performances and studio work",
           "Development of skills for the modern music industry"
+        ]
+      },
+      "button": "Trial Lesson"
+    }
+  },
+  "samira": {
+    "position": "Piano Teacher",
+    "hero": {
+      "title": "Piano Teacher: Samira Mukhubaliyeva",
+      "genres": "Classical (from beginner to advanced repertoire)",
+      "experience": "Over 15 Years of Teaching Experience",
+      "achievement": "Laureate of the Republic Competition (2004) — Sumgayit",
+      "button": "Book a Lesson"
+    },
+    "about": {
+      "title": "About Samira",
+      "text": "Samira Mukhubaliyeva is a professional pianist and accompanist with over 15 years of teaching experience. She graduated from the Asaf Zeynalli Music College and currently teaches piano to students of various ages and levels. As a laureate of the Republic Competition in 2004, Samira brings both academic excellence and performance experience to her lessons. She focuses on musicality, proper technique, and a deep understanding of the classical repertoire, helping students develop both technical skill and artistic sensitivity."
+    },
+    "philosophy": {
+      "title": "Teaching Philosophy",
+      "text": "\"My approach to teaching piano to children is based on cultivating love and interest in music through creative exercises, discipline, and positive energy. I help my students not only learn how to play but to feel music — to express themselves and connect emotionally through sound.\""
+    },
+    "specializations": {
+      "title": "Specializations",
+      "items": [
+        "Early childhood and beginner piano instruction",
+        "Music theory and solfeggio training",
+        "Accompaniment and ensemble performance",
+        "Classical piano repertoire (beginner to advanced)",
+        "Performance preparation and stage confidence"
+      ]
+    },
+    "experience": {
+      "title": "Experience & Credentials",
+      "items": [
+        "Graduate of Asaf Zeynalli Music College",
+        "Piano Teacher and Accompanist — Music College",
+        "Piano Instructor at IMEC",
+        "Laureate of Republic Competition (2004, Sumgayit)"
+      ]
+    },
+    "lessons": {
+      "title": "Lesson Information",
+      "style": {
+        "title": "Teaching Style",
+        "items": [
+          "Lesson Length: 45–60 minutes, designed for each age group",
+          "Encourages creativity and musical expression",
+          "Strong focus on technique and theory foundation",
+          "Friendly and structured learning environment"
+        ]
+      },
+      "availability": {
+        "title": "Availability",
+        "items": [
+          "Monday: 11:00–19:00",
+          "Tuesday: 11:00–19:00",
+          "Thursday: 11:00–19:00",
+          "Friday: 11:00–19:00"
+        ]
+      },
+      "button": "Trial Lesson"
+    }
+  },
+  "sugra": {
+    "position": "Piano and Music Therapy Teacher",
+    "hero": {
+      "title": "Piano and Music Therapy Teacher: Sugra Nahmadova",
+      "genres": "Classical, Rock, Pop",
+      "experience": "17 Years Teaching Experience",
+      "achievement": "Significant contribution to music education through creativity and empathy",
+      "button": "Book a Lesson"
+    },
+    "about": {
+      "title": "About Sugra",
+      "text": "Sugra Nahmadova is a professional piano teacher and music therapist with over 17 years of experience. Her approach combines musical education with emotional awareness and creative expression. She helps students not only master piano technique but also understand the healing and psychological power of music. Sugra’s lessons balance kindness and discipline, creating a supportive and motivating environment where each student can grow both musically and personally."
+    },
+    "philosophy": {
+      "title": "Teaching Philosophy",
+      "text": "\"I believe that teaching music goes beyond notes and keys — it’s about emotional connection, balance, and expression. My goal is to guide each student toward self-awareness through sound, using music as a bridge between feeling and understanding.\""
+    },
+    "specializations": {
+      "title": "Specializations",
+      "items": [
+        "Piano teaching for children and adults",
+        "Music therapy and emotional development through sound",
+        "Improvisation and creative expression",
+        "Music theory and ear training",
+        "Performance confidence and stage preparation"
+      ]
+    },
+    "experience": {
+      "title": "Experience & Credentials",
+      "items": [
+        "17 years of piano pedagogy experience",
+        "Certified music therapist",
+        "Experienced in both individual and group sessions",
+        "Focus on combining psychology and music education"
+      ]
+    },
+    "lessons": {
+      "title": "Lesson Information",
+      "style": {
+        "title": "Teaching Style",
+        "items": [
+          "Personalized lessons based on student’s goals and emotional state",
+          "Balance between strictness and encouragement",
+          "Integration of music therapy techniques",
+          "Fun, inspiring, and motivating sessions"
+        ]
+      },
+      "availability": {
+        "title": "Availability",
+        "items": [
+          "Flexible schedule — lessons arranged by appointment"
+        ]
+      },
+      "button": "Trial Lesson"
+    }
+  },
+  "metanet": {
+    "position": "Piano Teacher",
+    "hero": {
+      "title": "Piano Teacher: Mətanət Azmanlı",
+      "genres": "Classical",
+      "experience": "Over 30 Years Teaching Experience",
+      "achievement": "Dedicated her life to spreading love for music",
+      "button": "Book a Lesson"
+    },
+    "about": {
+      "title": "About Mətanət",
+      "text": "Mətanət Azmanlı is a highly experienced piano teacher with over 30 years of teaching experience. Born in Baku in 1970, she has been involved in professional music education since 1993. Her lifelong dedication to teaching has inspired many students to fall in love with music. Mətanət’s lessons combine classical discipline with emotional warmth, helping students build strong technique while developing a true appreciation for the art of piano playing."
+    },
+    "philosophy": {
+      "title": "Teaching Philosophy",
+      "text": "\"Everyone is capable of mastering a musical instrument — all it takes is patience, passion, and the right guidance. My goal is to awaken the love for music in each student and help them express their soul through the piano.\""
+    },
+    "specializations": {
+      "title": "Specializations",
+      "items": [
+        "Classical piano technique",
+        "Music theory and solfeggio",
+        "Sight-reading and ear training",
+        "Performance preparation and stage confidence",
+        "Developing musical expression and phrasing"
+      ]
+    },
+    "experience": {
+      "title": "Experience & Credentials",
+      "items": [
+        "Graduated from professional music education institutions in Azerbaijan",
+        "Over 30 years of teaching experience",
+        "Active contributor to music education since 1993",
+        "Specialist in classical piano and theory instruction"
+      ]
+    },
+    "lessons": {
+      "title": "Lesson Information",
+      "style": {
+        "title": "Teaching Style",
+        "items": [
+          "Traditional classical piano methodology",
+          "Patience and personal attention to every student",
+          "Focus on solid technical foundation",
+          "Encourages emotional and expressive playing"
+        ]
+      },
+      "availability": {
+        "title": "Availability",
+        "items": [
+          "Monday: Afternoon hours",
+          "Tuesday: Afternoon hours",
+          "Thursday: Afternoon hours",
+          "Friday: Afternoon hours",
+          "Saturday: After noon"
+        ]
+      },
+      "button": "Trial Lesson"
+    }
+  },
+  "fidan": {
+    "position": "Piano Teacher",
+    "hero": {
+      "title": "Piano Teacher: Fidan Niftaliyeva",
+      "genres": "Classical, Modern Music",
+      "experience": "6 Years Teaching Experience",
+      "achievement": "Performed as a solo pianist at national and international events",
+      "button": "Book a Lesson"
+    },
+    "about": {
+      "title": "About Fidan",
+      "text": "Fidan Niftaliyeva is a passionate pianist and piano instructor with 6 years of teaching experience. She has performed as a solo pianist at both national and international events, earning recognition for her expressive playing and deep musical understanding. As a graduate of the Azerbaijan State University of Arts, she brings a strong academic foundation and artistic sensibility to her teaching, inspiring students to explore the beauty of piano through discipline and creativity."
+    },
+    "philosophy": {
+      "title": "Teaching Philosophy",
+      "text": "\"My philosophy is that every student has a unique musical voice. My goal is to help each one discover and refine that voice through consistent practice, listening, and emotional connection to the music. Technique and passion go hand in hand — I teach both with equal importance.\""
+    },
+    "specializations": {
+      "title": "Specializations",
+      "items": [
+        "Classical piano performance",
+        "Sight-reading and ear training",
+        "Music theory and interpretation",
+        "Stage preparation and performance confidence",
+        "Repertoire development for all levels"
+      ]
+    },
+    "experience": {
+      "title": "Experience & Credentials",
+      "items": [
+        "Graduate of Azerbaijan State University of Arts",
+        "Performed as solo pianist at national and international events",
+        "6 years of private piano teaching experience",
+        "Strong background in classical and modern music styles"
+      ]
+    },
+    "lessons": {
+      "title": "Lesson Information",
+      "style": {
+        "title": "Teaching Style",
+        "items": [
+          "Individual piano lessons focused on technique and expression",
+          "Encourages both discipline and creativity",
+          "Personalized approach for different age groups and skill levels",
+          "Focus on developing emotional and technical balance"
+        ]
+      },
+      "availability": {
+        "title": "Availability",
+        "items": [
+          "Available on weekdays and weekends by appointment"
         ]
       },
       "button": "Trial Lesson"
